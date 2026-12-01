@@ -1,0 +1,128 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 43,
+  "codes": [
+    "보2"
+  ],
+  "chunk_ids": [
+    "0019_보2"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보2",
+        "title": "보행자 적색신호 횡단 개시, 적색신호 충격 사고",
+        "participants": [
+          "(보) 적색에 횡단 시작, 적색신호 충격",
+          "(차) 황색에 교차로 진입"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "value": 50
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": 5,
+            "original_text": "① 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": 5,
+            "original_text": "② 간선도로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": -5,
+            "original_text": "③ 주택·상점가·학교",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "집단횡단",
+            "value": -5,
+            "original_text": "집단횡단",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "④ 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인보호구역",
+            "value": -15,
+            "original_text": "어린이·노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 현저한 과실",
+            "value": -10,
+            "original_text": "차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 중대한 과실",
+            "value": -20,
+            "original_text": "차의 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·급차 보행",
+            "value": null,
+            "original_text": "정지·후퇴·급차 보행",
+            "value_status": "확인불가"
+          },
+          {
+            "party": "보행자",
+            "condition": "보행자 급진입",
+            "value": null,
+            "original_text": "보행자 급진입",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음",
+            "value": null,
+            "original_text": "⑤ 보·차도 구분 없음",
+            "value_status": "확인불가"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "REVIEW",
+    "expected_codes": [
+      "보2"
+    ],
+    "extracted_codes": [
+      "보2"
+    ],
+    "errors": [],
+    "warnings": [
+      "보2: 9번 조정값 확인 필요",
+      "보2: 11번 조정값 확인 필요"
+    ]
+  },
+  "usage": {
+    "input_tokens": 3535,
+    "output_tokens": 1387,
+    "total_tokens": 4922
+  }
+}

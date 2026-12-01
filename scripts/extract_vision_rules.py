@@ -9,6 +9,8 @@ from typing import Literal
 from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 from openai import OpenAI
+from collections import Counter
+
 
 
 # ==================================================
@@ -39,6 +41,9 @@ IMAGE_SCALE = 2.0
 
 # 테스트할 페이지 개수
 TEST_LIMIT = 5
+
+# Vision LLM 추출 결과 저장 폴더
+RESULT_DIR = ROOT / "rag" / "vision" / "results"
 
 # ============================================================
 # 1-2. OpenAI API 환경변수 설정
@@ -473,6 +478,314 @@ def extract_page_rules(image_path: Path, codes: list[str]) -> tuple[PageExtracti
     
     return result, response
 
+# ============================================================
+# 10. Vision LLM 추출 결과 검증 함수
+# ============================================================
+
+def validate_page_extraction(
+    expected_codes: list[str],
+    result: PageExtraction
+) -> dict:
+    """
+    Vision LLM으로 추출한 사고유형별 JSON을 검증한다.
+
+    PASS   : 기본적인 데이터 검증 통과
+    REVIEW : 불확실한 정보가 있어 원문 확인 필요
+    FAIL   : 명확한 데이터 오류 발견
+
+    주의:
+    PASS는 PDF 원문과 완전히 일치한다는 의미가 아니다.
+    """
+
+    errors = []
+    warnings = []
+
+    # 1. 사고유형 코드 확인
+    extracted_codes = [
+        accident.accident_code
+        for accident in result.accidents
+    ]
+
+    missing_codes = set(expected_codes) - set(extracted_codes)
+    extra_codes = set(extracted_codes) - set(expected_codes)
+
+    if missing_codes:
+        errors.append(
+            f"누락된 사고유형: {sorted(missing_codes)}"
+        )
+
+    if extra_codes:
+        errors.append(
+            f"예상하지 않은 사고유형: {sorted(extra_codes)}"
+        )
+
+    # 같은 사고유형이 중복 추출됐는지 확인
+    code_counts = Counter(extracted_codes)
+
+    duplicates = [
+        code
+        for code, count in code_counts.items()
+        if count > 1
+    ]
+
+    if duplicates:
+        errors.append(
+            f"중복된 사고유형: {duplicates}"
+        )
+
+    # 2. 사고유형별 데이터 검증
+    for accident in result.accidents:
+
+        code = accident.accident_code
+
+        # 기본 과실비율 존재 여부
+        if not accident.base_fault:
+            errors.append(
+                f"{code}: 기본 과실비율 누락"
+            )
+
+        # 기본 과실비율 범위 확인
+        for fault in accident.base_fault:
+            if not 0 <= fault.value <= 100:
+                errors.append(
+                    f"{code}: 기본 과실비율 범위 오류 "
+                    f"({fault.party}: {fault.value})"
+                )
+
+        # A/B 비율이 모두 있을 때 합계 검증
+        fault_parties = {
+            fault.party: fault.value
+            for fault in accident.base_fault
+        }
+
+        if (
+            set(fault_parties) == {"A", "B"}
+            and len(accident.base_fault) == 2
+        ):
+            if fault_parties["A"] + fault_parties["B"] != 100:
+                errors.append(
+                    f"{code}: A/B 기본 과실비율 합계 오류"
+                )
+
+        # 3. 수정요소 검증
+        for index, adjustment in enumerate(
+            accident.adjustments,
+            start=1
+        ):
+
+            # 수정요소 이름 확인
+            if not adjustment.condition.strip():
+                errors.append(
+                    f"{code}: {index}번 수정요소 이름 누락"
+                )
+
+            # 적용 당사자 확인
+            if not adjustment.party.strip():
+                errors.append(
+                    f"{code}: {index}번 적용 당사자 누락"
+                )
+
+            # 조정값과 상태의 일치 여부
+            if adjustment.value_status == "적용값":
+
+                if adjustment.value is None:
+                    errors.append(
+                        f"{code}: {index}번 조정값 누락"
+                    )
+
+            elif adjustment.value_status in {
+                "비적용", "공란", "확인불가"
+            }:
+
+                if adjustment.value is not None:
+                    errors.append(
+                        f"{code}: {index}번 조정값 상태 불일치"
+                    )
+
+            if adjustment.value_status == "확인불가":
+                warnings.append(
+                    f"{code}: {index}번 조정값 확인 필요"
+                )
+
+        # 4. 불확실한 정보 확인
+        if accident.uncertainties:
+            warnings.append(
+                f"{code}: 확인 불가 항목 "
+                f"{accident.uncertainties}"
+            )
+
+    # 페이지 전체 불확실성 확인
+    if result.page_uncertainties:
+        warnings.extend(result.page_uncertainties)
+
+    # 5. 최종 검증 상태 결정
+    if errors:
+        status = "FAIL"
+
+    elif warnings:
+        status = "REVIEW"
+
+    else:
+        status = "PASS"
+
+    return {
+        "status": status,
+        "expected_codes": expected_codes,
+        "extracted_codes": extracted_codes,
+        "errors": errors,
+        "warnings": warnings
+    }
+
+# ============================================================
+# 11. 여러 PDF 페이지를 순차적으로 분석
+# ============================================================
+
+def process_vision_pages(pages: list[dict], limit: int = TEST_LIMIT) -> None:
+    """
+    page_manifest.json에서 정리한 페이지 목록을 순차적으로
+    vision LLM으로 분석한다.
+
+    매개변수:
+        pages: group_by_page() 결과
+        limit: 이번 실행에서 처리할 최대 페이지 수
+    
+    기존 JSON 파일이 있으면 재분석하지 않는다.
+    """
+
+    # 분석 댓아 페이지 선택
+    target_pages = pages[:limit]
+
+    # 실행 결과 집계
+    counts = {
+        'PASS':0,
+        'REVIEW':0,
+        'FAIL':0,
+        'SKIP':0,
+        'ERROR':0
+    }
+
+    # 결과 저장 폴더 생성
+    RESULT_DIR.mkdir(
+        parents=True,
+        exist_ok=True
+    )
+
+    print("\n=== 7단계: 여러 페이지 자동 분석 ===")
+    print(f"분석 대상 페이지 수: {len(target_pages)}")
+
+    # 페이지별 순차 처리
+    for index, page_info in enumerate(target_pages, start=1):
+        # manifest에서 추출한 정보
+        corpus = page_info['corpus']
+        pdf_page = page_info['pdf_page']
+        codes = page_info['codes']
+        chunk_ids = page_info['chunk_ids']
+
+        # 이미지 파일 경로
+        image_path = IMAGE_DIR / f'{corpus}_page_{pdf_page:04d}.png'
+
+        # JSON 파일 경로
+        output_file = RESULT_DIR / f'{corpus}_page_{pdf_page:04d}.json'
+
+        print("\n" + "=" * 50)
+        print(f"진행: {index}/{len(target_pages)}")
+        print(f"코퍼스: {corpus}")
+        print(f"PDF 페이지: {pdf_page}")
+        print(f"사고유형 코드: {codes}")
+
+        # 1. 이미 분석한 JSON 파일이 있으면 건너뛰기
+        if output_file.exists():
+            print("[SKIP] 기존 JSON 파일 존재")
+            counts['SKIP'] += 1
+            continue
+        
+        try:
+            # 2. 이미지 파일이 없으면 PDF에서 생성
+            if not image_path.is_file():
+                pdf_path = get_pdf_path(corpus)
+
+                render_pdf_page(
+                    pdf_path = pdf_path,
+                    pdf_page = pdf_page,
+                    output_path = image_path
+                )
+
+                print("[IMAGE] PDF 이미지 생성")
+            
+            # 3. Vision LLM 분석
+            result, response = extract_page_rules(
+                image_path = image_path,
+                codes=codes
+            )
+
+            # 4. JSON 추출 결과 검증
+            validation = validate_page_extraction(
+                expected_codes = codes,
+                result = result
+            )
+
+            status = validation['status']
+            
+            # 5. 토큰 사용량 정리
+            usage = None
+
+            if response.usage:
+                usage = {
+                    'input_tokens': response.usage.input_tokens,
+                    'output_tokens': response.usage.output_tokens,
+                    'total_tokens': response.usage.total_tokens
+                }
+
+            # 6. 추출 데이터 + 검증 결과 생성
+            output_data = {
+                'corpus' : corpus,
+                'pdf_page' : pdf_page,
+                'codes' : codes,
+                'chunk_ids' : chunk_ids,
+                'extraction': result.model_dump(),
+                'validation': validation,
+                'usage': usage
+            }
+
+            # 7. JSON 파일 저장
+            with output_file.open('w', encoding='utf-8') as f:
+                json.dump(output_data, f, ensure_ascii=False, indent=2)
+            
+            # 8. 결과 출력
+            counts[status] += 1
+            print(f"검증 상태: {status}")
+            print(f"추출 코드: {validation['extracted_codes']}")
+            print(f"JSON 저장: {output_file}")
+
+             # 확인이 필요한 항목 출력
+            for warning in validation["warnings"]:
+                print(f"[REVIEW] {warning}")
+
+            # 데이터 오류 출력
+            for error in validation["errors"]:
+                print(f"[FAIL] {error}")
+
+            if usage:
+                print(f"총 토큰: {usage['total_tokens']}")
+
+        except Exception as e:
+            # 한 페이지에서 오류가 발생하더라도
+            # 다음 페이지 분석은 계속 진행
+            counts["ERROR"] += 1
+
+            print(
+                f"[ERROR] {corpus} "
+                f"{pdf_page}페이지: {type(e).__name__}: {e}"
+            )
+
+    # 전체 실행 결과 요약
+    print("\n=== 7단계 실행 결과 ===")
+
+    for status, count in counts.items():
+        print(f"{status}: {count}개")
+
+    print("\n=== 7단계 테스트 완료 ===")
+
 
 
 # ============================================================
@@ -564,78 +877,150 @@ if __name__ == "__main__":
 
     print("\n=== 3단계 테스트 완료 ===")
 
-    # 4단계 테스트
-    print("\n=== 4단계: Vision LLM 페이지별 분석 ===")
+    # # 4단계 테스트
+    # print("\n=== 4단계: Vision LLM 페이지별 분석 ===")
 
-    # target_page 디버깅
-    print("\n=== 47페이지 검색 디버깅 ===")
+    # # target_page 디버깅
+    # print("\n=== 47페이지 검색 디버깅 ===")
 
-    print("pages 자료형:", type(pages))
-    print("pages 개수:", len(pages))
+    # print("pages 자료형:", type(pages))
+    # print("pages 개수:", len(pages))
 
-    for page in pages:
-        if str(page["pdf_page"]) == "47":
+    # for page in pages:
+    #     if str(page["pdf_page"]) == "47":
 
-            print("찾은 페이지:", page)
-            print("corpus:", repr(page["corpus"]))
-            print("pdf_page:", repr(page["pdf_page"]))
-            print("pdf_page 자료형:", type(page["pdf_page"]))
+    #         print("찾은 페이지:", page)
+    #         print("corpus:", repr(page["corpus"]))
+    #         print("pdf_page:", repr(page["pdf_page"]))
+    #         print("pdf_page 자료형:", type(page["pdf_page"]))
 
-    # PDF 47페이지에 해당하는 데이터 선택(보3, 보4)
-    target_page = next(
-        (
-            page
-            for page in pages
-            if (
-                page["corpus"] == "common_2023"
-                and page["pdf_page"] == 47
-            )
-        ),
-        None
+    # # PDF 47페이지에 해당하는 데이터 선택(보3, 보4)
+    # target_page = next(
+    #     (
+    #         page
+    #         for page in pages
+    #         if (
+    #             page["corpus"] == "common_2023"
+    #             and page["pdf_page"] == 47
+    #         )
+    #     ),
+    #     None
+    # )
+
+    # if target_page is None:
+    #     raise ValueError("PDF 47페이지 데이터를 찾지 못했습니다.")
+
+    # # 47페이지 PNG 이미지
+    # image_path = IMAGE_DIR / "common_2023_page_0047.png"
+
+    # if not image_path.is_file():
+    #     raise FileNotFoundError("이미지 파일이 없습니다.")
+
+    # # 한 페이지 이미지를 전달하고
+    # # 보3, 보4를 동시에 추출
+    # result, response = extract_page_rules(
+    #     image_path=image_path,
+    #     codes= target_page["codes"]
+    # )
+
+    # # 추출 결과
+    # print("\n=== Vision LLM JSON 결과 ===")
+
+    # print(result.model_dump_json(indent=2))
+
+    # # 요청한 사고유형과 실제 추출된 사고유형 비교
+    # expected_codes = set(target_page["codes"])
+
+    # extracted_codes = {
+    #     rule.accident_code for rule in result.accidents
+    # }
+
+    # print("\n=== 사고유형 코드 확인 ===")
+    # print(f"요청 코드: {sorted(expected_codes)}")
+    # print(f"추출 코드: {sorted(extracted_codes)}")
+
+    # if expected_codes == extracted_codes:
+    #     print("[검증 통과] 사고유형 코드 일치")
+    # else:
+    #     print("[검증 실패] 사고유형 코드 불일치")
+
+    # # 토큰사용량
+    # if response.usage:
+    #     print("\n=== 토큰 사용량 ===")
+    #     print(f"입력 토큰: {response.usage.input_tokens}")
+    #     print(f"출력 토큰: {response.usage.output_tokens}")
+    #     print(f"총 토큰: {response.usage.total_tokens}")
+
+    # print("\n=== 4단계 테스트 완료 ===")
+
+    # # ========================================================
+    # # 5단계 테스트: JSON 데이터 검증
+    # # ========================================================
+
+    # print("\n=== 5단계: 추출 결과 검증 ===")
+
+    # validation = validate_page_extraction(
+    #     expected_codes=target_page["codes"],
+    #     result=result
+    # )
+
+    # print("검증 상태:", validation["status"])
+    # print("요청 코드:", validation["expected_codes"])
+    # print("추출 코드:", validation["extracted_codes"])
+
+    # print("\n오류 목록:")
+    # if validation["errors"]:
+    #     for error in validation["errors"]:
+    #         print("-", error)
+    # else:
+    #     print("없음")
+
+    # print("\n확인 필요 항목:")
+    # if validation["warnings"]:
+    #     for warning in validation["warnings"]:
+    #         print("-", warning)
+    # else:
+    #     print("없음")
+
+    # print("\n=== 5단계 TEST 완료 ===")
+
+    # # ========================================================
+    # # 6단계: Vision LLM 추출 결과 JSON 저장
+    # # ========================================================
+
+    # # 저장 폴더 생성
+    # RESULT_DIR.mkdir(parents=True, exist_ok=True)
+
+    # # JSON 파일명 생성
+    # output_file = RESULT_DIR / (
+    #     f"{target_page['corpus']}_page_{target_page['pdf_page']:04d}.json"
+    # )
+
+    # # 추출 결과와 검증 결과 함께 저장
+    # output_data = {
+    #     "corpus": target_page["corpus"],
+    #     "pdf_page": target_page["pdf_page"],
+    #     "chunk_ids": target_page["chunk_ids"],
+    #     "extraction": result.model_dump(),
+    #     "validation": validation
+    # }
+
+    # # JSON 파일 저장
+    # with output_file.open("w", encoding="utf-8") as f:
+    #     json.dump(
+    #         output_data,
+    #         f,
+    #         ensure_ascii=False,
+    #         indent=2
+    #     )
+
+    # print(f"\nJSON 저장 완료: {output_file}")
+
+    # ========================================================
+    # 7단계 테스트: 여러 페이지 자동 분석
+    # ========================================================
+
+    process_vision_pages(
+        pages=pages,
+        limit=5
     )
-
-    if target_page is None:
-        raise ValueError("PDF 47페이지 데이터를 찾지 못했습니다.")
-
-    # 47페이지 PNG 이미지
-    image_path = IMAGE_DIR / "common_2023_page_0047.png"
-
-    if not image_path.is_file():
-        raise FileNotFoundError("이미지 파일이 없습니다.")
-
-    # 한 페이지 이미지를 전달하고
-    # 보3, 보4를 동시에 추출
-    result, response = extract_page_rules(
-        image_path=image_path,
-        codes= target_page["codes"]
-    )
-
-    # 추출 결과
-    print("\n=== Vision LLM JSON 결과 ===")
-
-    print(result.model_dump_json(indent=2))
-
-    # 요청한 사고유형과 실제 추출된 사고유형 비교
-    expected_codes = set(target_page["codes"])
-
-    extracted_codes = {
-        rule.accident_code for rule in result.accidents
-    }
-
-    print("\n=== 사고유형 코드 확인 ===")
-    print(f"요청 코드: {sorted(expected_codes)}")
-    print(f"추출 코드: {sorted(extracted_codes)}")
-
-    if expected_codes == extracted_codes:
-        print("[검증 통과] 사고유형 코드 일치")
-    else:
-        print("[검증 실패] 사고유형 코드 불일치")
-
-    # 토큰사용량
-    if response.usage:
-        print("\n=== 토큰 사용량 ===")
-        print(f"입력 토큰: {response.usage.input_tokens}")
-        print(f"출력 토큰: {response.usage.output_tokens}")
-        print(f"총 토큰: {response.usage.total_tokens}")
-
-    print("\n=== 4단계 테스트 완료 ===")
