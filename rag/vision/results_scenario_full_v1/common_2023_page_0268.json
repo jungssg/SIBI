@@ -1,0 +1,128 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 268,
+  "codes": [
+    "차12-1"
+  ],
+  "chunk_ids": [
+    "0087_차12-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차12-1",
+        "title": "우측도로 직진 대 좌측도로 직진(동일폭)",
+        "participants": [
+          "A: 우측 도로에서 직진",
+          "B: 좌측 도로에서 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "(가) A와 B 동시 진입",
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(가) A와 B 동시 진입",
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "A",
+            "scenario": "(나) A 선진입, B 후진입",
+            "value": 30,
+            "original_value": "30",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(나) A 선진입, B 후진입",
+            "value": 70,
+            "original_value": "70",
+            "reference_code": null
+          },
+          {
+            "party": "A",
+            "scenario": "(다) A 후진입, B 선진입",
+            "value": 70,
+            "original_value": "70",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(다) A 후진입, B 선진입",
+            "value": 30,
+            "original_value": "30",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "서행(일시정지 포함)",
+            "value": -10,
+            "original_text": "A 서행(일시정지 포함)",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행(일시정지 포함)",
+            "value": -10,
+            "original_text": "B 서행(일시정지 포함)",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차12-1"
+    ],
+    "extracted_codes": [
+      "차12-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 994,
+    "total_tokens": 5815
+  }
+}

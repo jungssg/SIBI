@@ -1,0 +1,149 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 378,
+  "codes": [
+    "차43-3"
+  ],
+  "chunk_ids": [
+    "0119_차43-3"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차43-3",
+        "title": "좌우 동시 차로 변경(진로 변경) 사고",
+        "participants": [
+          "A차량: 오른쪽 3차로에서 2차로로 진로 변경",
+          "B차량: 왼쪽 1차로에서 2차로로 진로 변경"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 50,
+            "original_value": "50",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 50,
+            "original_value": "50",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "진로변경 신호불이행·지연",
+            "value": 10,
+            "original_text": "A 진로변경 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "전용차로 위반",
+            "value": 10,
+            "original_text": "A 전용차로 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "정체차로변경",
+            "value": 10,
+            "original_text": "① A 정체차로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "진로변경 금지장소",
+            "value": 20,
+            "original_text": "A 진로변경 금지장소",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "정차후 출발",
+            "value": 20,
+            "original_text": "② A 정차후 출발",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경 신호불이행·지연",
+            "value": 10,
+            "original_text": "B 진로변경 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "전용차로 위반",
+            "value": 10,
+            "original_text": "B 전용차로 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "정체차로변경",
+            "value": 10,
+            "original_text": "① B 정체차로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경 금지장소",
+            "value": 20,
+            "original_text": "B 진로변경 금지장소",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차43-3"
+    ],
+    "extracted_codes": [
+      "차43-3"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1015,
+    "total_tokens": 5836
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 563,
+  "codes": [
+    "거10-3",
+    "거10-4"
+  ],
+  "chunk_ids": [
+    "0180_거10-3~거10-4"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "거10-3",
+        "title": "선행 우회전 자전거 대 후행 직진 자동차",
+        "participants": [
+          "(A) 선행 우회전(미리 우측끝으로 다가서지 않음)",
+          "(B) 후행 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "야간·기타 시야장애",
+            "value": 5,
+            "original_text": "A 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인근에 자전거도로가 있는 경우",
+            "value": 5,
+            "original_text": "A 인근에 자전거도로가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "신호불이행",
+            "value": 10,
+            "original_text": "① A 신호불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "진로변경 금지장소",
+            "value": 10,
+            "original_text": "① A 진로변경 금지장소",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 5,
+            "original_text": "① A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 10,
+            "original_text": "① A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "어린이·노인·장애인",
+            "value": -10,
+            "original_text": "① A 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "진로상에 주차 혹은 우회전차가 있어 진행을 방해한 때",
+            "value": -10,
+            "original_text": "① A 진로상에 주차 혹은 우회전차가 있어 진행을 방해한 때",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      },
+      {
+        "accident_code": "거10-4",
+        "title": "선행 우회전 자전거(미리 우측끝으로 다가섬) 대 후행 직진 자동차",
+        "participants": [
+          "(A) 선행 우회전(미리 우측끝으로 다가섬)",
+          "(B) 후행 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "야간·기타 시야장애",
+            "value": 5,
+            "original_text": "A 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인근에 자전거도로가 있는 경우",
+            "value": 5,
+            "original_text": "A 인근에 자전거도로가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "진로변경 신호불이행",
+            "value": 10,
+            "original_text": "① A 진로변경 신호불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "진로변경 금지장소",
+            "value": 10,
+            "original_text": "① A 진로변경 금지장소",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 5,
+            "original_text": "① A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 10,
+            "original_text": "① A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "어린이·노인·장애인",
+            "value": -10,
+            "original_text": "① A 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "진로상에 주차 혹은 우회전차가 있어 진행을 방해한 때",
+            "value": -10,
+            "original_text": "① A 진로상에 주차 혹은 우회전차가 있어 진행을 방해한 때",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "거10-3",
+      "거10-4"
+    ],
+    "extracted_codes": [
+      "거10-3",
+      "거10-4"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4826,
+    "output_tokens": 1971,
+    "total_tokens": 6797
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 78,
+  "codes": [
+    "보17",
+    "보18"
+  ],
+  "chunk_ids": [
+    "0029_보17~보18"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보17",
+        "title": "우회전 자동차 횡단보도 통과 후(後) [보행자 녹색(적색)신호 횡단 중 사고]",
+        "participants": [
+          "보행자: 횡단보도 10m 이내 횡단",
+          "자동차: 우회전(우회전 허용 금지)",
+          "그림상 자동차는 우회전 전용 신호등에 따라 우회전하고, 보행자는 횡단보도를 건너는 상황"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": "(가) 녹색 횡단",
+            "value": 10,
+            "original_value": "10",
+            "reference_code": null
+          },
+          {
+            "party": "보행자",
+            "scenario": "(나) 적색 횡단",
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "보행자 급진입",
+            "value": 5,
+            "original_text": "보행자급진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": 10,
+            "original_text": "야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": 10,
+            "original_text": "간선도로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·ㄹ자 보행",
+            "value": 10,
+            "original_text": "① 정지·후퇴·ㄹ자 보행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "횡단금지규제 있음",
+            "value": 10,
+            "original_text": "횡단금지규제 있음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": -5,
+            "original_text": "주택·상점가·학교",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "집단횡단",
+            "value": -5,
+            "original_text": "집단횡단",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음",
+            "value": -5,
+            "original_text": "보·차도 구분 없음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인보호구역",
+            "value": -15,
+            "original_text": "어린이·노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "자동차",
+            "condition": "차의 현저한 과실",
+            "value": -10,
+            "original_text": "③ 차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "자동차",
+            "condition": "차의 중대한 과실",
+            "value": -20,
+            "original_text": "차의 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      },
+      {
+        "accident_code": "보18",
+        "title": "보행자 적색신호 횡단 중 사고",
+        "participants": [
+          "보행자: 횡단보도 10m 이내 적색 횡단",
+          "자동차: 우회전(우회전 허용)",
+          "그림상 자동차는 우회전 전용 신호등에 따라 우회전하고, 보행자는 적색 신호에 횡단보도를 건너는 상황"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "보행자 급진입",
+            "value": 5,
+            "original_text": "보행자급진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": 10,
+            "original_text": "야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": 10,
+            "original_text": "간선도로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·ㄹ자 보행",
+            "value": 10,
+            "original_text": "정지·후퇴·ㄹ자 보행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "횡단금지규제 있음",
+            "value": 20,
+            "original_text": "② 횡단금지규제 있음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": -5,
+            "original_text": "주택·상점가·학교",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "집단횡단",
+            "value": -5,
+            "original_text": "집단횡단",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음",
+            "value": -5,
+            "original_text": "보·차도 구분 없음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인보호구역",
+            "value": -15,
+            "original_text": "어린이·노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "자동차",
+            "condition": "차의 현저한 과실",
+            "value": -10,
+            "original_text": "③ 차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "자동차",
+            "condition": "차의 중대한 과실",
+            "value": -20,
+            "original_text": "차의 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "보17",
+      "보18"
+    ],
+    "extracted_codes": [
+      "보17",
+      "보18"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4822,
+    "output_tokens": 2567,
+    "total_tokens": 7389
+  }
+}

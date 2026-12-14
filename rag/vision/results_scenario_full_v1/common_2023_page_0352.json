@@ -1,0 +1,100 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 352,
+  "codes": [
+    "차41-1"
+  ],
+  "chunk_ids": [
+    "0113_차41-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차41-1",
+        "title": "양 차량 주행 중 후방 추돌(앞차량 정지 직후 포함)",
+        "participants": [
+          "A차량: 뒤차(후행), 추돌",
+          "B차량: 앞차(선행), 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "주택가·상점가 등",
+            "value": 10,
+            "original_text": "④ 주택가·상점가 등",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "저속주행 또는 편도3차로 이상 도로에서 이유 없는 정지",
+            "value": 10,
+            "original_text": "① B 저속주행 또는 편도3차로 이상 도로에서 이유 없는 정지",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "제동등화의 고장",
+            "value": 20,
+            "original_text": "② B 제동등화의 고장",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "이유 없는 급정지",
+            "value": 30,
+            "original_text": "③ B 이유 없는 급정지",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차41-1"
+    ],
+    "extracted_codes": [
+      "차41-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1144,
+    "total_tokens": 5965
+  }
+}

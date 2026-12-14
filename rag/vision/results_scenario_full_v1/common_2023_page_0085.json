@@ -1,0 +1,263 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 85,
+  "codes": [
+    "보20",
+    "보21"
+  ],
+  "chunk_ids": [
+    "0031_보20~보21"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보20",
+        "title": "직선도로 횡단보도 부근 보행자 횡단 사고",
+        "participants": [
+          "(보) 횡단보도 10m 이내 횡단",
+          "(차) 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": null,
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": 10,
+            "original_text": "① 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": 10,
+            "original_text": "① 간선도로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·ㄹ자 보행",
+            "value": 10,
+            "original_text": "① 정지·후퇴·ㄹ자 보행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "횡단금지규제 있음",
+            "value": 10,
+            "original_text": "② 횡단금지규제 있음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": -5,
+            "original_text": "② 주택·상점가·학교",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "집단횡단",
+            "value": -5,
+            "original_text": "② 집단횡단",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음(중앙선이 있음)",
+            "value": -5,
+            "original_text": "③ 보·차도 구분 없음(중앙선이 있음)",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음(중앙선이 없음)",
+            "value": -15,
+            "original_text": "④ 보·차도 구분 없음(중앙선이 없음)",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지선 안쪽 지점",
+            "value": -10,
+            "original_text": "⑤ 정지선 안쪽 지점",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "⑤ 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "노인·장애인보호구역",
+            "value": -15,
+            "original_text": "⑤ 노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이 보호구역(신호기 미설치 횡단보도 (또는 정지선이 설치된 경우))",
+            "value": -30,
+            "original_text": "⑥ 어린이 보호구역(신호기 미설치 횡단보도 (또는 정지선이 설치된 경우))",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 현저한 과실",
+            "value": -10,
+            "original_text": "⑦ 차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 중대한 과실",
+            "value": -20,
+            "original_text": "⑦ 차의 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보행자급진입",
+            "value": null,
+            "original_text": "보행자급진입",
+            "value_status": "비적용"
+          }
+        ],
+        "uncertainties": []
+      },
+      {
+        "accident_code": "보21",
+        "title": "육교 및 지하도 부근 보행자 횡단 사고",
+        "participants": [
+          "(보) 육교 및 지하도 10m 이내 횡단",
+          "(차) 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": 10,
+            "original_text": "① 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": 10,
+            "original_text": "① 간선도로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·ㄹ자 보행",
+            "value": 10,
+            "original_text": "① 정지·후퇴·ㄹ자 보행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "횡단금지규제 있음",
+            "value": 10,
+            "original_text": "② 횡단금지규제 있음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": -5,
+            "original_text": "② 주택·상점가·학교",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "집단횡단",
+            "value": -5,
+            "original_text": "② 집단횡단",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음",
+            "value": -5,
+            "original_text": "② 보·차도 구분 없음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "② 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인보호구역",
+            "value": -15,
+            "original_text": "② 어린이·노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 현저한 과실",
+            "value": -10,
+            "original_text": "⑦ 차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 중대한 과실",
+            "value": -20,
+            "original_text": "⑦ 차의 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보행자 급진입",
+            "value": null,
+            "original_text": "보행자 급진입",
+            "value_status": "비적용"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "보20",
+      "보21"
+    ],
+    "extracted_codes": [
+      "보20",
+      "보21"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4822,
+    "output_tokens": 2591,
+    "total_tokens": 7413
+  }
+}

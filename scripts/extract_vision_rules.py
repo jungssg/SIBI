@@ -40,10 +40,12 @@ IMAGE_DIR = ROOT / "rag" / "vision" / "images"
 IMAGE_SCALE = 2.0
 
 # 테스트할 페이지 개수
-TEST_LIMIT = 5
+TEST_LIMIT = None
+IMAGE_TEST_LIMIT = 5
 
 # Vision LLM 추출 결과 저장 폴더
-RESULT_DIR = ROOT / "rag" / "vision" / "results"
+# RESULT_DIR = ROOT / "rag" / "vision" / "results"
+RESULT_DIR = ROOT / "rag" / "vision" / "results_scenario_full_v1"
 
 # ============================================================
 # 1-2. OpenAI API 환경변수 설정
@@ -241,24 +243,35 @@ def render_pdf_page(pdf_path: Path, pdf_page: int, output_path: Path) -> Path:
 class FaultRatio(BaseModel):
     """
     원본 PDF에 표시된 당사자별 기본 과실비율
-    
-    예시:
-        A60 B40
-        => A: 60, B: 40
-        
-        보행자 기본 과실비율 10
-        => 보행자 :10
-
-        원문에 없는 상대방 비율은 임의로 생성하지 않는다
     """
 
     party: str = Field(
         description= "원문에 표시된 당사자 구분(A, B, 보행자 등)"
     )
 
+    # 기본 과실비율을 구분하는 사고 조건
+    scenario: str | None = Field(
+        default=None,
+        description="(가), (나), (다) 등의 조건과 해당 상황"
+    )
+
+    # 해당 조건의 기본 과실 비율
     value: int = Field(
         description= "원본 표에 표시된 기본 과실비율"
     )
+
+    # 원문 표의 값
+    original_value: str | None = Field(
+        default=None,
+        description= "30, 0, - 등 PDF 원문 표시"
+    )
+
+    # 다른 사고유형 기준을 참조하는 경우
+    reference_code: str | None = Field(
+        default=None,
+        description="기준 통합 또는 준용 대상 사고유형 코드"
+    )
+
 
 class Adjustment(BaseModel):
     """
@@ -386,6 +399,33 @@ PDF 페이지 이미지에 포함된 사고유형별 기준을
 - '비적용'과 빈 셀을 구분한다.
 - 확인할 수 없는 조정값은 추측하지 않는다.
 
+[수정요소 명칭 정확도]
+- 수정요소의 명칭은 원본 PDF 표에 인쇄된 문자 그대로 추출한다.
+- 익숙한 교통 용어로 추측하거나 바꾸지 않는다.
+- 특히 '정지·후퇴·ㄹ자 보행'은 '정지·후퇴·교차 보행',
+  '정지·후퇴·급차 보행'과 다른 명칭이다.
+- 한글 자모 'ㄹ'을 한글 음절이나 다른 단어로 바꾸지 않는다.
+- condition과 original_text 모두 원문 명칭을 정확히 보존한다.
+- 문자를 확실하게 읽지 못했다면 추측하지 않고 uncertainties에 기록한다.
+
+[표의 병합 셀 해석]
+- 수정요소 표를 단순한 텍스트 목록이 아닌 행과 열이 있는 표로 분석한다.
+- 조정값 열의 셀이 여러 행에 걸쳐 병합되어 있는지 확인한다.
+- '비적용' 셀이 여러 수정요소 행에 걸쳐 병합되어 있다면
+  해당하는 모든 행의 value_status를 '비적용'으로 기록한다.
+- 이 경우 모든 해당 행의 value는 null로 기록한다.
+- 병합 셀 안에서 글자가 없는 행을 '공란'이나 '확인불가'로
+  잘못 분류하지 않는다.
+- 단, 실제 병합 여부를 확인할 수 없는 경우에는
+  임의로 '비적용'을 확장하지 않는다.
+- '공란'은 실제로 조정값 셀이 비어 있는 경우에만 사용한다.
+- '확인불가'는 이미지에서 해당 정보를 판독할 수 없는 경우에만 사용한다.
+
+[최종 대조]
+- 수정요소 표의 행 개수와 추출한 adjustments 개수를 비교한다.
+- 각 행의 명칭, 조정값, 부호, 적용 상태를 다시 비교한다.
+- 병합된 조정값이 모든 관련 행에 반영되었는지 확인한다.
+
 [5. 누락 방지]
 - 사고유형마다 수정요소 표를 처음부터 끝까지 확인한다.
 - 추출한 항목을 원본 표와 다시 대조한다.
@@ -398,6 +438,33 @@ PDF 페이지 이미지에 포함된 사고유형별 기준을
 - 원본 PDF에 존재하는 정보만 추출한다.
 - 추출 결과의 정확성이 불확실하면 추측하지 않는다.
 - 사고유형별 정보를 각각 독립적으로 반환한다.
+
+[조건별 기본 과실비율]
+- 기본 과실비율이 (가), (나), (다) 등으로 구분되어 있으면
+  각 조건을 독립적으로 추출한다.
+- 각 조건의 의미를 scenario에 기록한다.
+- 같은 사고유형 내의 여러 기본 비율을 하나로 합산하지 않는다.
+- A/B 차량 모두에 기본 비율이 표시되어 있다면
+  동일한 scenario에 해당하는 A와 B를 각각 추출한다.
+- 조건별로 기본 과실비율이 달라도 수정요소 표가 공통이라면
+  adjustments는 중복 생성하지 않는다.
+
+[기준 통합 및 원문 기호]
+- 원문에서 숫자 대신 '-'가 표시되어 있으면
+  임의로 0으로 변환하지 않는다.
+- 기본 과실비율의 원문 표시를 original_value에 기록한다.
+- 다른 사고유형 기준과 통합하거나 준용한다는 설명이
+  확인되는 경우 reference_code에 해당 코드를 기록한다.
+- 기준 통합 여부를 확인할 수 없다면 임의로 추측하지 않는다.
+
+[수정요소 번호와 명칭]
+- 번호 셀이 여러 행에 걸쳐 병합되어 있으면
+  동일 번호가 관련된 모든 수정요소에 대응함을 인식한다.
+- 수정요소의 문구에 원문에 없는 단어를 삽입하지 않는다.
+- 행의 세부 조건을 임의로 생략하거나 다른 행과 합치지 않는다.
+- 확실하게 판독한 정보에 단순한 설명을 추가하기 위해
+  uncertainties를 사용하지 않는다.
+- uncertainties에는 실제 판독 불확실성만 기록한다.
 """
 
 # ============================================================
@@ -546,6 +613,20 @@ def validate_page_extraction(
 
         # 기본 과실비율 범위 확인
         for fault in accident.base_fault:
+            if fault.value is None:
+                if fault.reference_code:
+                    # 다른 기준을 참조하므로 검증 보류
+                    warnings.append(
+                        f"{code}: {fault.reference_code} 기준 참조 확인 필요"
+                    )
+                else:
+                    # 수치와 참조 정보가 모두 없다면 확인 필요
+                    warnings.append(
+                        f'{code}: 기본 과실비율 수치 확인 필요'
+                    )
+                continue
+
+            # 기본 과실비율 범위 검증
             if not 0 <= fault.value <= 100:
                 errors.append(
                     f"{code}: 기본 과실비율 범위 오류 "
@@ -653,7 +734,7 @@ def process_vision_pages(pages: list[dict], limit: int = TEST_LIMIT) -> None:
     """
 
     # 분석 댓아 페이지 선택
-    target_pages = pages[:limit]
+    target_pages = pages[:TEST_LIMIT]
 
     # 실행 결과 집계
     counts = {
@@ -821,7 +902,7 @@ if __name__ == "__main__":
 
     # 2단계 테스트
     
-    test_pages = pages[:TEST_LIMIT]
+    test_pages = pages[:IMAGE_TEST_LIMIT]
 
     for index, page_info in enumerate(test_pages, start=1):
         
@@ -1017,7 +1098,7 @@ if __name__ == "__main__":
     # print(f"\nJSON 저장 완료: {output_file}")
 
     # ========================================================
-    # 7단계 테스트: 여러 페이지 자동 분석
+    # 테스트: 여러 페이지 자동 분석
     # ========================================================
 
     process_vision_pages(

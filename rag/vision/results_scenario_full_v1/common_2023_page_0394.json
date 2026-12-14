@@ -1,0 +1,107 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 394,
+  "codes": [
+    "차45-1"
+  ],
+  "chunk_ids": [
+    "0125_차45-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차45-1",
+        "title": "황색실선 추월 직진(좌회전) 대 선행 좌회전",
+        "participants": [
+          "A: 추월 직진(또는 좌회전)",
+          "B: 좌회전"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경신호 지연",
+            "value": 10,
+            "original_text": "① B 진로변경신호 지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경신호 불이행",
+            "value": 10,
+            "original_text": "① B 진로변경신호 불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "미리 중앙선에 다가서지 않음",
+            "value": 10,
+            "original_text": "② B 미리 중앙선에 다가서지 않음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차45-1"
+    ],
+    "extracted_codes": [
+      "차45-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 635,
+    "total_tokens": 5456
+  }
+}

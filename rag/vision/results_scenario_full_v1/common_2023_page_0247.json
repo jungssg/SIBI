@@ -1,0 +1,107 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 247,
+  "codes": [
+    "차10-1"
+  ],
+  "chunk_ids": [
+    "0080_차10-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차10-1",
+        "title": "일시정지 위반 좌회전 대 좌회전",
+        "participants": [
+          "(A) 좌회전(일시정지 위반)",
+          "(B) 좌회전"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "좌회전 방법 위반",
+            "value": 10,
+            "original_text": "A 좌회전 방법 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "일시정지 후 출발",
+            "value": -10,
+            "original_text": "① A 일시정지 후 출발",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "좌회전 방법 위반",
+            "value": 10,
+            "original_text": "B 좌회전 방법 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차10-1"
+    ],
+    "extracted_codes": [
+      "차10-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 911,
+    "total_tokens": 5732
+  }
+}

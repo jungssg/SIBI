@@ -1,0 +1,128 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 223,
+  "codes": [
+    "차6-1"
+  ],
+  "chunk_ids": [
+    "0072_차6-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차6-1",
+        "title": "신호직진 대 직진(좌회전)",
+        "participants": [
+          "A차량: 신호기가 없는 도로에서 직진(좌회전 포함)",
+          "B차량: 신호기에 의해 교통정리가 이루어지는 교차로에서 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "(가) B차량 녹색신호",
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(가) B차량 녹색신호",
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          },
+          {
+            "party": "A",
+            "scenario": "(나) B차량 황색신호",
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(나) B차량 황색신호",
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "A",
+            "scenario": "(다) B차량 적색신호",
+            "value": 10,
+            "original_value": "10",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(다) B차량 적색신호",
+            "value": 90,
+            "original_value": "90",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "소회전·대회전",
+            "value": 10,
+            "original_text": "소회전·대회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차6-1"
+    ],
+    "extracted_codes": [
+      "차6-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1117,
+    "total_tokens": 5938
+  }
+}

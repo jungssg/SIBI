@@ -1,0 +1,107 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 117,
+  "codes": [
+    "보33"
+  ],
+  "chunk_ids": [
+    "0042_보33"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보33",
+        "title": "이륜차 횡단보도 횡단주행 중 사고",
+        "participants": [
+          "보행자: 횡단보도 횡단",
+          "이륜차: 횡단보도 횡단"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": 5,
+            "original_text": "야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·ㄹ자 보행",
+            "value": 5,
+            "original_text": "정지·후퇴·ㄹ자 보행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "마주보는 방향",
+            "value": 5,
+            "original_text": "① 마주보는 방향",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": -5,
+            "original_text": "주택·상점가·학교",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인보호구역",
+            "value": -15,
+            "original_text": "어린이·노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "이륜차의 현저한 과실",
+            "value": -10,
+            "original_text": "② 이륜차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "이륜차의 중대한 과실",
+            "value": -20,
+            "original_text": "이륜차의 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "보33"
+    ],
+    "extracted_codes": [
+      "보33"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4819,
+    "output_tokens": 974,
+    "total_tokens": 5793
+  }
+}

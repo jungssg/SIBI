@@ -1,0 +1,142 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 302,
+  "codes": [
+    "차16-5"
+  ],
+  "chunk_ids": [
+    "0097_차16-5"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차16-5",
+        "title": "소로 직진 대 왼쪽 대로 좌회전",
+        "participants": [
+          "A차량: 오른쪽 도로에서 진입하여 소로를 직진",
+          "B차량: 왼쪽 도로에서 진입하여 대로를 좌회전"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 45,
+            "original_value": "45",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 55,
+            "original_value": "55",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "A 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "대좌회전",
+            "value": 10,
+            "original_text": "B 대좌회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "신호불이행,지연",
+            "value": 10,
+            "original_text": "B 신호불이행,지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "B 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "좌회전 금지위반",
+            "value": 20,
+            "original_text": "B 좌회전 금지위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "B 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "좌회전 완료직후",
+            "value": -30,
+            "original_text": "① B 좌회전 완료직후",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "삼거리(T자) 교차로",
+            "value": 10,
+            "original_text": "② B 삼거리(T자) 교차로",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차16-5"
+    ],
+    "extracted_codes": [
+      "차16-5"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1074,
+    "total_tokens": 5895
+  }
+}

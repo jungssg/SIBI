@@ -1,0 +1,114 @@
+{
+  "corpus": "roundabout_2025",
+  "pdf_page": 54,
+  "codes": [
+    "회전-11"
+  ],
+  "chunk_ids": [
+    "roundabout_202506_0013_회전-11"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "회전-11",
+        "title": "선진입 회전차량과 후진입 직후 차로변경 차량 간 사고",
+        "participants": [
+          "레드(A): 9시 방향 1차로에서 진입하여 회전",
+          "블루(B): 6시 방향에서 진입하며 1차로로 차로변경"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 10,
+            "original_value": "10",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 90,
+            "original_value": "90",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "레드(A)",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "레드(A) 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "레드(A)",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "레드(A) 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "레드(A)",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "레드(A) 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "레드(A)",
+            "condition": "선진입",
+            "value": -10,
+            "original_text": "레드(A) 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "블루(B)",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "블루(B) 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "블루(B)",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "블루(B) 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "블루(B)",
+            "condition": "중과실",
+            "value": 20,
+            "original_text": "블루(B) 중과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "블루(B)",
+            "condition": "선진입",
+            "value": -10,
+            "original_text": "블루(B) 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "회전-11"
+    ],
+    "extracted_codes": [
+      "회전-11"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 758,
+    "total_tokens": 5579
+  }
+}

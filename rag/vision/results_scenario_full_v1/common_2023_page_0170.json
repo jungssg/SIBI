@@ -1,0 +1,114 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 170,
+  "codes": [
+    "차2-3"
+  ],
+  "chunk_ids": [
+    "0056_차2-3"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차2-3",
+        "title": "황색직진 대 녹색신호위반 좌회전 진입 후 황색에 충돌",
+        "participants": [
+          "A: 황색직진",
+          "B: 녹색직진 신호에 좌회전 진입 후 황색에 충돌"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "교차로 정체중 진입",
+            "value": 10,
+            "original_text": "A 교차로 정체중 진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "소좌회전·대좌회전",
+            "value": 10,
+            "original_text": "B 소좌회전·대좌회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "B 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "좌회전 완료직후",
+            "value": -10,
+            "original_text": "B 좌회전 완료직후",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차2-3"
+    ],
+    "extracted_codes": [
+      "차2-3"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 909,
+    "total_tokens": 5730
+  }
+}

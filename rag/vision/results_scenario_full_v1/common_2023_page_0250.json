@@ -1,0 +1,107 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 250,
+  "codes": [
+    "차11-1"
+  ],
+  "chunk_ids": [
+    "0081_차11-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차11-1",
+        "title": "교차로 노면 표시 위반 사고",
+        "participants": [
+          "A: 직진(좌회전 노면표시차로)",
+          "B: 좌회전(직진·좌회전 노면표시차로)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "(가) B 녹색 좌회전 신호",
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(가) B 녹색 좌회전 신호",
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          },
+          {
+            "party": "A",
+            "scenario": "(나) B 녹색 직진·좌회전 신호(B 선행)",
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(나) B 녹색 직진·좌회전 신호(B 선행)",
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경 신호불이행·지연",
+            "value": 10,
+            "original_text": "① B 진로변경 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차11-1"
+    ],
+    "extracted_codes": [
+      "차11-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 887,
+    "total_tokens": 5708
+  }
+}

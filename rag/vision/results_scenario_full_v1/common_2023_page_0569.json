@@ -1,0 +1,228 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 569,
+  "codes": [
+    "거31-1",
+    "거31-2"
+  ],
+  "chunk_ids": [
+    "0182_거31-1~거31-2"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "거31-1",
+        "title": "자동차 추돌 사고",
+        "participants": [
+          "A: 피추돌",
+          "B: 추돌"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "야간·기타 시야장애",
+            "value": 5,
+            "original_text": "A 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인근에 자전거도로가 있는 경우",
+            "value": 5,
+            "original_text": "A 인근에 자전거도로가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "급 진로변경",
+            "value": 10,
+            "original_text": "A 급 진로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "우측 가장자리로 가지 않음",
+            "value": 10,
+            "original_text": "A 우측 가장자리로 가지 않음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "이유 없는 급정지",
+            "value": 10,
+            "original_text": "① A 이유 없는 급정지",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 5,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 10,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "어린이·노인·장애인",
+            "value": -10,
+            "original_text": "A 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      },
+      {
+        "accident_code": "거31-2",
+        "title": "자전거 추돌 사고",
+        "participants": [
+          "A: 추돌",
+          "B: 피추돌"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 5,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 10,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "어린이·노인·장애인",
+            "value": -10,
+            "original_text": "A 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인근에 자전거도로가 있는 경우",
+            "value": null,
+            "original_text": "A 인근에 자전거도로가 있는 경우",
+            "value_status": "비적용"
+          },
+          {
+            "party": "A",
+            "condition": "우측 가장자리로 가지 않음",
+            "value": null,
+            "original_text": "A 우측 가장자리로 가지 않음",
+            "value_status": "비적용"
+          },
+          {
+            "party": "B",
+            "condition": "제동 등 고장",
+            "value": 10,
+            "original_text": "② B 제동 등 고장",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "급 진로변경",
+            "value": 20,
+            "original_text": "B 급 진로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "이유 없는 급정지",
+            "value": 30,
+            "original_text": "① B 이유 없는 급정지",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "거31-1",
+      "거31-2"
+    ],
+    "extracted_codes": [
+      "거31-1",
+      "거31-2"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4826,
+    "output_tokens": 1843,
+    "total_tokens": 6669
+  }
+}

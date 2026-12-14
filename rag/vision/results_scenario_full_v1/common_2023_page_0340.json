@@ -1,0 +1,156 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 340,
+  "codes": [
+    "차32-1"
+  ],
+  "chunk_ids": [
+    "0110_차32-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차32-1",
+        "title": "직진 대 맞은편 직진(교행사고)",
+        "participants": [
+          "(A) 직진",
+          "(B) 맞은편 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 50,
+            "original_value": "50",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 50,
+            "original_value": "50",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "올라가는 차량",
+            "value": 10,
+            "original_text": "① A 올라가는 차량",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "가상의 중앙선 침범",
+            "value": 20,
+            "original_text": "② A 가상의 중앙선 침범",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "③ A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "③ A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "일방통행위반",
+            "value": 30,
+            "original_text": "④ A 일방통행위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "정지",
+            "value": -10,
+            "original_text": "⑤ A 정지",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "회피",
+            "value": -10,
+            "original_text": "⑥ A 회피",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "올라가는 차량",
+            "value": 10,
+            "original_text": "① B 올라가는 차량",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "가상의 중앙선 침범",
+            "value": 20,
+            "original_text": "② B 가상의 중앙선 침범",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "③ B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "③ B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "일방통행위반",
+            "value": 30,
+            "original_text": "④ B 일방통행위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "정지",
+            "value": -10,
+            "original_text": "⑤ B 정지",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "회피",
+            "value": -10,
+            "original_text": "⑥ B 회피",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차32-1"
+    ],
+    "extracted_codes": [
+      "차32-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1286,
+    "total_tokens": 6107
+  }
+}

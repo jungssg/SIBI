@@ -1,0 +1,128 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 313,
+  "codes": [
+    "차18-2"
+  ],
+  "chunk_ids": [
+    "0101_차18-2"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차18-2",
+        "title": "신호 없는 사거리(十자) 교차로에서 좌회전 대 맞은편 우회전",
+        "participants": [
+          "A: 좌회전",
+          "B: 맞은편 우회전"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "소좌회전·대좌회전",
+            "value": 10,
+            "original_text": "A 소좌회전·대좌회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "좌회전이후 차로변경",
+            "value": 10,
+            "original_text": "A 좌회전이후 차로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "A 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "대우회전",
+            "value": 10,
+            "original_text": "B 대우회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "우회전이후 차로변경",
+            "value": 10,
+            "original_text": "B 우회전이후 차로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "B 명확한 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차18-2"
+    ],
+    "extracted_codes": [
+      "차18-2"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 941,
+    "total_tokens": 5762
+  }
+}

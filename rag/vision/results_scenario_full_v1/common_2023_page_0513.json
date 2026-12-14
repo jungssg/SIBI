@@ -1,0 +1,228 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 513,
+  "codes": [
+    "거3-1",
+    "거3-2"
+  ],
+  "chunk_ids": [
+    "0163_거3-1~거3-2"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "거3-1",
+        "title": "일시정지위반 직진 자전거 대 직진 자동차",
+        "participants": [
+          "A: 일시정지 위반 후 직진하는 자전거",
+          "B: 직진 자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "야간·기타 시야장애",
+            "value": 5,
+            "original_text": "A 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "좌측통행",
+            "value": 5,
+            "original_text": "A 좌측통행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인근에 자전거도로가 있는 경우",
+            "value": 5,
+            "original_text": "A 인근에 자전거도로가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 5,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 10,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "어린이·노인·장애인",
+            "value": -10,
+            "original_text": "A 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "A 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "B 명확한 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      },
+      {
+        "accident_code": "거3-2",
+        "title": "직진 자전거 대 일시정지위반 직진 자동차",
+        "participants": [
+          "A: 직진 자전거",
+          "B: 일시정지 위반 후 직진하는 자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 10,
+            "original_value": "10",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 90,
+            "original_value": "90",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "야간·기타 시야장애",
+            "value": 5,
+            "original_text": "A 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "좌측통행",
+            "value": 5,
+            "original_text": "A 좌측통행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인근에 자전거도로가 있는 경우",
+            "value": 5,
+            "original_text": "A 인근에 자전거도로가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 5,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 10,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "어린이·노인·장애인",
+            "value": -10,
+            "original_text": "A 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "A 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "B 명확한 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "거3-1",
+      "거3-2"
+    ],
+    "extracted_codes": [
+      "거3-1",
+      "거3-2"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4826,
+    "output_tokens": 1636,
+    "total_tokens": 6462
+  }
+}

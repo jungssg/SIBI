@@ -1,0 +1,121 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 579,
+  "codes": [
+    "거41-1"
+  ],
+  "chunk_ids": [
+    "0185_거41-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "거41-1",
+        "title": "도로횡단 자전거 대 정상통행 자동차",
+        "participants": [
+          "(A) 횡단 자전거",
+          "(B) 정상통행 자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "2차로 이상인 경우",
+            "value": 5,
+            "original_text": "① 2차로 이상인 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인근에 자전거도로가 있는 경우",
+            "value": 5,
+            "original_text": "① A 인근에 자전거도로가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "야간·기타 시야장애",
+            "value": 10,
+            "original_text": "② A 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 5,
+            "original_text": "② A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 10,
+            "original_text": "② A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "어린이·노인·장애인",
+            "value": -10,
+            "original_text": "② A 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "차도가 아닌 장소에서 진입한 경우",
+            "value": null,
+            "original_text": "③ A 차도가 아닌 장소에서 진입한 경우",
+            "value_status": "비적용"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "③ B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "③ B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "거41-1"
+    ],
+    "extracted_codes": [
+      "거41-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1211,
+    "total_tokens": 6032
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 442,
+  "codes": [
+    "차54-2"
+  ],
+  "chunk_ids": [
+    "0141_차54-2"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차54-2",
+        "title": "회전 2차로 이상 회전 대 대(大)진입",
+        "participants": [
+          "A: 회전1차로 회전",
+          "B: 회전1차로로 곧바로 진입",
+          "2차로형 회전교차로 내부 1차로를 회전 중인 A차량과, 회전교차로 내부 2차로를 거쳐 1차로까지 크게 진입하는 B차량이 충돌"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 10,
+            "original_value": "10",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 90,
+            "original_value": "90",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "A 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "B 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "일시정지",
+            "value": -10,
+            "original_text": "① B 일시정지",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "② B 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진입신호불이행·지연",
+            "value": 10,
+            "original_text": "③ B 진입신호불이행·지연",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차54-2"
+    ],
+    "extracted_codes": [
+      "차54-2"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 954,
+    "total_tokens": 5775
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 401,
+  "codes": [
+    "차45-3"
+  ],
+  "chunk_ids": [
+    "0127_차45-3"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차45-3",
+        "title": "선행 직진 대 후행 좌측 앞지르기(금지 장소)",
+        "participants": [
+          "A: 선행 직진",
+          "B: 후행 추월(금지장소)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차45-3"
+    ],
+    "extracted_codes": [
+      "차45-3"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 622,
+    "total_tokens": 5443
+  }
+}

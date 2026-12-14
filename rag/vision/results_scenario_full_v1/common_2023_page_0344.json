@@ -1,0 +1,121 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 344,
+  "codes": [
+    "차33-1"
+  ],
+  "chunk_ids": [
+    "0111_차33-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차33-1",
+        "title": "직진(우회전)차와 유턴차 사이의 사고",
+        "participants": [
+          "A: 직진",
+          "B: 유턴"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "(가) 상시유턴구역",
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(가) 상시유턴구역",
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          },
+          {
+            "party": "A",
+            "scenario": "(나) 신호유턴",
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(나) 신호유턴",
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "신호위반(가)",
+            "value": 80,
+            "original_text": "① A 신호위반(가)",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "신호불이행·지연",
+            "value": 10,
+            "original_text": "② B 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "③ B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "회전종료 직후의 사고(가)",
+            "value": -10,
+            "original_text": "④ B 회전종료 직후의 사고(가)",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차33-1"
+    ],
+    "extracted_codes": [
+      "차33-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1155,
+    "total_tokens": 5976
+  }
+}

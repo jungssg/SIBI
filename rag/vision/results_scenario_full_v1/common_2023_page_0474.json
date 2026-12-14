@@ -1,0 +1,107 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 474,
+  "codes": [
+    "차55-6"
+  ],
+  "chunk_ids": [
+    "0150_차55-6"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차55-6",
+        "title": "긴급자동차 진로변경 사고",
+        "participants": [
+          "(A) 직진",
+          "(B) 진로변경(긴급자동차)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 90,
+            "original_value": "90",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 10,
+            "original_value": "10",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "① A 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행",
+            "value": -10,
+            "original_text": "① B 서행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "급차로변경",
+            "value": 10,
+            "original_text": "② B 급차로변경",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차55-6"
+    ],
+    "extracted_codes": [
+      "차55-6"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 734,
+    "total_tokens": 5555
+  }
+}

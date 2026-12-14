@@ -1,0 +1,114 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 566,
+  "codes": [
+    "거21-1"
+  ],
+  "chunk_ids": [
+    "0181_거21-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "거21-1",
+        "title": "역통행 자전거 대 정상통행 자동차",
+        "participants": [
+          "A: 역통행 자전거",
+          "B: 정상통행 자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "인근에 자전거도로가 있는 경우",
+            "value": 5,
+            "original_text": "A 인근에 자전거도로가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "도로 가장자리로 통행하지 않은 경우",
+            "value": 10,
+            "original_text": "A 도로 가장자리로 통행하지 않은 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 5,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 10,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "어린이·노인·장애인",
+            "value": -10,
+            "original_text": "A 어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "진로상에 주차 혹은 우회전차가 있어 진행을 방해한 때",
+            "value": -10,
+            "original_text": "A 진로상에 주차 혹은 우회전차가 있어 진행을 방해한 때",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "거21-1"
+    ],
+    "extracted_codes": [
+      "거21-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 837,
+    "total_tokens": 5658
+  }
+}

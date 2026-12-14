@@ -1,0 +1,114 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 366,
+  "codes": [
+    "차42-3"
+  ],
+  "chunk_ids": [
+    "0116_차42-3"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차42-3",
+        "title": "고속도로(자동차전용도로 포함) 갓길 주·정차 중 추돌",
+        "participants": [
+          "A: 추돌",
+          "B: 피추돌(갓길 주정차중)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "야간, 악천후 등 시야확보 곤란",
+            "value": 10,
+            "original_text": "B 야간, 악천후 등 시야확보 곤란",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "차로 일부 점용",
+            "value": 20,
+            "original_text": "① B 차로 일부 점용",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "부득이한 사정이 없는 주정차",
+            "value": 10,
+            "original_text": "② B 부득이한 사정이 없는 주정차",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "안전표지 미설치",
+            "value": 10,
+            "original_text": "③ B 안전표지 미설치",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차42-3"
+    ],
+    "extracted_codes": [
+      "차42-3"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 938,
+    "total_tokens": 5759
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 67,
+  "codes": [
+    "보13"
+  ],
+  "chunk_ids": [
+    "0026_보13"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보13",
+        "title": "횡단보도 내(內) (신호등 없음)",
+        "participants": [
+          "(보) 횡단보도 횡단",
+          "(차) 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·ㄹ자 보행",
+            "value": 10,
+            "original_text": "정지·후퇴·ㄹ자 보행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "야간·가시 장애",
+            "value": 15,
+            "original_text": "① 야간·가시 장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": 15,
+            "original_text": "① 간선도로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": -5,
+            "original_text": "주택·상점가·학교",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "집단횡단",
+            "value": -5,
+            "original_text": "집단횡단",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음(중앙선이 있음)",
+            "value": -5,
+            "original_text": "② 보·차도 구분 없음(중앙선이 있음)",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음(중앙선이 없음)",
+            "value": -15,
+            "original_text": "③ 보·차도 구분 없음(중앙선이 없음)",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "노인·장애인보호구역",
+            "value": -15,
+            "original_text": "노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이 보호구역(신호기 미설치 횡단보도 (또는 정지선이 설치된 경우))",
+            "value": -30,
+            "original_text": "④ 어린이 보호구역(신호기 미설치 횡단보도 (또는 정지선이 설치된 경우))",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 현저한 과실",
+            "value": -10,
+            "original_text": "차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 중대한 과실",
+            "value": -20,
+            "original_text": "차의 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보행자 급진입",
+            "value": null,
+            "original_text": "보행자 급진입",
+            "value_status": "비적용"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "보13"
+    ],
+    "extracted_codes": [
+      "보13"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4819,
+    "output_tokens": 1398,
+    "total_tokens": 6217
+  }
+}

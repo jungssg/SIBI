@@ -1,0 +1,86 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 436,
+  "codes": [
+    "차53-1"
+  ],
+  "chunk_ids": [
+    "0139_차53-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차53-1",
+        "title": "횡단보도(보행자적색) 횡단 대 신호에 따라 직진(좌회전)",
+        "participants": [
+          "A: 보행자 신호가 적색인 횡단보도를 횡단하는 보행자",
+          "B: 녹색 신호에 따라 직진(좌회전)하는 차량"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차53-1"
+    ],
+    "extracted_codes": [
+      "차53-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 465,
+    "total_tokens": 5286
+  }
+}

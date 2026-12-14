@@ -1,0 +1,121 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 361,
+  "codes": [
+    "차42-2"
+  ],
+  "chunk_ids": [
+    "0115_차42-2"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차42-2",
+        "title": "일반 도로 가장자리(갓길 포함) 주·정차",
+        "participants": [
+          "(A) 주·정차 중인 차량",
+          "(B) A차량을 동일방향에서 후행하여 진행하다 추돌한 차량"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "시야불량",
+            "value": 10,
+            "original_text": "① A 시야불량",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "주정차 금지장소",
+            "value": 10,
+            "original_text": "② A 주정차 금지장소",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "주정차 방법 위반",
+            "value": 10,
+            "original_text": "③ A 주정차 방법 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "비상등화 등 안전조치 불이행",
+            "value": 10,
+            "original_text": "④ A 비상등화 등 안전조치 불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "회피불능",
+            "value": -10,
+            "original_text": "⑤ A 회피불능",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차42-2"
+    ],
+    "extracted_codes": [
+      "차42-2"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 959,
+    "total_tokens": 5780
+  }
+}

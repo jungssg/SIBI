@@ -1,0 +1,142 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 325,
+  "codes": [
+    "차21-1"
+  ],
+  "chunk_ids": [
+    "0105_차21-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차21-1",
+        "title": "좌측 좌회전 대 우측 좌회전",
+        "participants": [
+          "(A) 좌회전(왼쪽차)",
+          "(B) 좌회전(오른쪽차)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "좌회전 방법 위반",
+            "value": 10,
+            "original_text": "① A 좌회전 방법 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "대좌회전",
+            "value": 10,
+            "original_text": "② A 대좌회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "무리한 끼어들기/진로방해",
+            "value": 10,
+            "original_text": "③ A 무리한 끼어들기/진로방해",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "A 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "좌회전 방법 위반",
+            "value": 10,
+            "original_text": "① B 좌회전 방법 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "소좌회전",
+            "value": 10,
+            "original_text": "② B 소좌회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "무리한 끼어들기/진로방해",
+            "value": 10,
+            "original_text": "③ B 무리한 끼어들기/진로방해",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "B 명확한 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차21-1"
+    ],
+    "extracted_codes": [
+      "차21-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1402,
+    "total_tokens": 6223
+  }
+}

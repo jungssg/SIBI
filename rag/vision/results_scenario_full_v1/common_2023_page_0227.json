@@ -1,0 +1,100 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 227,
+  "codes": [
+    "차7-1"
+  ],
+  "chunk_ids": [
+    "0073_차7-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차7-1",
+        "title": "직진 대 일시정지위반 직진",
+        "participants": [
+          "A: 일시정지 표지가 없는 도로를 이용해 교차로에 진입하여 직진",
+          "B: 일시정지 표지가 있는 도로를 이용해 교차로에 진입하여 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "A 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "B 명확한 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차7-1"
+    ],
+    "extracted_codes": [
+      "차7-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 657,
+    "total_tokens": 5478
+  }
+}

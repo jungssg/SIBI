@@ -1,0 +1,100 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 386,
+  "codes": [
+    "차43-6"
+  ],
+  "chunk_ids": [
+    "0122_차43-6"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차43-6",
+        "title": "갓길로 진로변경 대 갓길 직진",
+        "participants": [
+          "A: 일반도로·고속도로에서 갓길로 진로변경",
+          "B: 갓길에서 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "A차량이 갓길로 진입하려고 진로변경하고 B차량은 갓길에서 진행 중인 상황",
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "A차량이 갓길로 진입하려고 진로변경하고 B차량은 갓길에서 진행 중인 상황",
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "진로변경 신호불이행·지연",
+            "value": 10,
+            "original_text": "① A 진로변경 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "추월상황",
+            "value": 10,
+            "original_text": "② A 추월상황",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차43-6"
+    ],
+    "extracted_codes": [
+      "차43-6"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 710,
+    "total_tokens": 5531
+  }
+}

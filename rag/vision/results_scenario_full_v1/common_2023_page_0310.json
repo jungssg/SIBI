@@ -1,0 +1,114 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 310,
+  "codes": [
+    "차18-1"
+  ],
+  "chunk_ids": [
+    "0100_차18-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차18-1",
+        "title": "중앙선 없는 이면도로에서 우회전 대 우측 좌회전",
+        "participants": [
+          "A: 우회전",
+          "B: 우측 좌회전"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 50,
+            "original_value": "50",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 50,
+            "original_value": "50",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "우회전방법 위반",
+            "value": 10,
+            "original_text": "A 우회전방법 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "A 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "좌회전방법 위반",
+            "value": 10,
+            "original_text": "B 좌회전방법 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "B 명확한 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차18-1"
+    ],
+    "extracted_codes": [
+      "차18-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 734,
+    "total_tokens": 5555
+  }
+}

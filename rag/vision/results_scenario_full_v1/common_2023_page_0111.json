@@ -1,0 +1,114 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 111,
+  "codes": [
+    "보30"
+  ],
+  "chunk_ids": [
+    "0040_보30"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보30",
+        "title": "보행자 위험행위 사고",
+        "participants": [
+          "(보) 차도에서 놀기, 누워 있음",
+          "(차) 차도 주행"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": 10,
+            "original_text": "간선도로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": 20,
+            "original_text": "① 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": -10,
+            "original_text": "주택·상점가·학교",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주·정차 후 출발",
+            "value": -10,
+            "original_text": "② 주·정차 후 출발",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "밝은 장소",
+            "value": -10,
+            "original_text": "밝은 장소",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인보호구역",
+            "value": -15,
+            "original_text": "어린이·노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 현저한 과실",
+            "value": -10,
+            "original_text": "③ 차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 중대한 과실",
+            "value": -20,
+            "original_text": "차의 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "보30"
+    ],
+    "extracted_codes": [
+      "보30"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4819,
+    "output_tokens": 801,
+    "total_tokens": 5620
+  }
+}

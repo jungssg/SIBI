@@ -1,0 +1,121 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 107,
+  "codes": [
+    "보29-1"
+  ],
+  "chunk_ids": [
+    "0038_보29-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보29-1",
+        "title": "보행자 전용도로 사고",
+        "participants": [
+          "(보) 보행자 전용도로 보행",
+          "(차) 보행자 전용도로 침범 주행"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": null,
+            "original_text": "야간·기타 시야장애",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": null,
+            "original_text": "간선도로",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·ㄹ자 보행",
+            "value": null,
+            "original_text": "정지·후퇴·ㄹ자 보행",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "보행자 급 진입",
+            "value": null,
+            "original_text": "보행자 급 진입",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": null,
+            "original_text": "주택·상점가·학교",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": null,
+            "original_text": "어린이·노인·장애인",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인 보호구역",
+            "value": null,
+            "original_text": "어린이·노인·장애인 보호구역",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 현저한 과실",
+            "value": null,
+            "original_text": "차의 현저한 과실",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 중대한 과실",
+            "value": null,
+            "original_text": "차의 중대한 과실",
+            "value_status": "비적용"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음",
+            "value": null,
+            "original_text": "보·차도 구분 없음",
+            "value_status": "비적용"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "보29-1"
+    ],
+    "extracted_codes": [
+      "보29-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1025,
+    "total_tokens": 5846
+  }
+}

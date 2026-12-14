@@ -1,0 +1,114 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 178,
+  "codes": [
+    "차2-6"
+  ],
+  "chunk_ids": [
+    "0059_차2-6"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차2-6",
+        "title": "녹색 비보호 좌회전 대 맞은편 녹색 직진",
+        "participants": [
+          "A차량: 녹색 신호에 비보호 좌회전",
+          "B차량: 맞은편에서 녹색 신호에 교차로로 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 90,
+            "original_value": "90",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 10,
+            "original_value": "10",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "급 좌회전",
+            "value": 10,
+            "original_text": "① A 급 좌회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "신호불이행,지연",
+            "value": 10,
+            "original_text": "② A 신호불이행,지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "비보호좌회전 표지없음",
+            "value": -10,
+            "original_text": "③ B 비보호좌회전 표지없음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "시야 제한",
+            "value": -10,
+            "original_text": "④ B 시야 제한",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차2-6"
+    ],
+    "extracted_codes": [
+      "차2-6"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 891,
+    "total_tokens": 5712
+  }
+}

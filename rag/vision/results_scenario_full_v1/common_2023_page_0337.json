@@ -1,0 +1,121 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 337,
+  "codes": [
+    "차31-4"
+  ],
+  "chunk_ids": [
+    "0109_차31-4"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차31-4",
+        "title": "정차 후 후진 대 맞은편 중앙선침범 좌회전(유턴)",
+        "participants": [
+          "A: 정차 후 후진",
+          "B: 중앙선 넘어 불법좌회전(또는 유턴)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 후방주시태만",
+            "value": 20,
+            "original_text": "현저한 후방주시태만",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "이중 실선 중앙선 침범",
+            "value": 10,
+            "original_text": "이중 실선 중앙선 침범",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "신호불이행·지연",
+            "value": 10,
+            "original_text": "신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "좌회전 완료 직후",
+            "value": -10,
+            "original_text": "좌회전 완료 직후",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차31-4"
+    ],
+    "extracted_codes": [
+      "차31-4"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 916,
+    "total_tokens": 5737
+  }
+}

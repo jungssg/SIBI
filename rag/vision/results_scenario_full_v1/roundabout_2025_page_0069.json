@@ -1,0 +1,114 @@
+{
+  "corpus": "roundabout_2025",
+  "pdf_page": 69,
+  "codes": [
+    "회전-15"
+  ],
+  "chunk_ids": [
+    "roundabout_202506_0017_회전-15"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "회전-15",
+        "title": "선진입 회전 후 차로변경하여 진출하는 차량과 후진입 차량 간 사고",
+        "participants": [
+          "레드(A): 12시 방향 1차로로 선진입한 후 회전하다 2차로로 차로변경하여 3시 방향으로 진출",
+          "블루(B): 6시 방향에서 후진입하여 12시 방향으로 직진 또는 9시 방향으로 회전"
+        ],
+        "base_fault": [
+          {
+            "party": "레드(A)",
+            "scenario": null,
+            "value": 30,
+            "original_value": "30",
+            "reference_code": null
+          },
+          {
+            "party": "블루(B)",
+            "scenario": null,
+            "value": 70,
+            "original_value": "70",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "레드(A)",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "레드(A) 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "레드(A)",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "레드(A) 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "레드(A)",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "레드(A) 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "레드(A)",
+            "condition": "선진입",
+            "value": -10,
+            "original_text": "레드(A) 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "블루(B)",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "블루(B) 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "블루(B)",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "블루(B) 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "블루(B)",
+            "condition": "중과실",
+            "value": 20,
+            "original_text": "블루(B) 중과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "블루(B)",
+            "condition": "선진입",
+            "value": -10,
+            "original_text": "블루(B) 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "회전-15"
+    ],
+    "extracted_codes": [
+      "회전-15"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 777,
+    "total_tokens": 5598
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 119,
+  "codes": [
+    "보34"
+  ],
+  "chunk_ids": [
+    "0043_보34"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보34",
+        "title": "차도가 아닌 장소에서의 보행자 횡단 사고",
+        "participants": [
+          "(보) 횡단",
+          "(차) 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "보행자 급진입",
+            "value": 5,
+            "original_text": "보행자 급진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": 10,
+            "original_text": "야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": 10,
+            "original_text": "간선도로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·ㄹ자 보행",
+            "value": 10,
+            "original_text": "정지·후퇴·ㄹ자 보행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "횡단금지 규제 있음",
+            "value": 10,
+            "original_text": "횡단금지 규제 있음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보행자의 중대한 과실",
+            "value": 10,
+            "original_text": "① 보행자의 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "집단횡단",
+            "value": -5,
+            "original_text": "집단횡단",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보·차도 구분 없음",
+            "value": -5,
+            "original_text": "보·차도 구분 없음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인보호구역",
+            "value": -15,
+            "original_text": "어린이·노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 현저한 과실",
+            "value": -10,
+            "original_text": "차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 중대한 과실",
+            "value": -20,
+            "original_text": "차의 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "보34"
+    ],
+    "extracted_codes": [
+      "보34"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4819,
+    "output_tokens": 1150,
+    "total_tokens": 5969
+  }
+}

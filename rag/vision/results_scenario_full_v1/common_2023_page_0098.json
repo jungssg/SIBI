@@ -1,0 +1,128 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 98,
+  "codes": [
+    "보26"
+  ],
+  "chunk_ids": [
+    "0035_보26"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보26",
+        "title": "차도보행중 사고(보·차도 경계 거리)",
+        "participants": [
+          "차량: 보도와 차도의 구분이 있는 도로에서 차도를 진행",
+          "보행자: 차도가 아닌 장소로 진출하거나 차도가 아닌 장소에서 차도로 진입하다가 차도를 통행하는 차량에 충격됨"
+        ],
+        "base_fault": [
+          {
+            "party": "보행자",
+            "scenario": "(가) 보·차도 경계선으로부터 1m 이내의 차도 부분을 보행",
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          },
+          {
+            "party": "보행자",
+            "scenario": "(나) 보·차도 경계선으로부터 1m 이상인 차도 부분을 보행",
+            "value": 30,
+            "original_value": "30",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "보행자",
+            "condition": "야간·기타 시야장애",
+            "value": 10,
+            "original_text": "② 야간·기타 시야장애",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "정지·후퇴·ㄹ자 보행",
+            "value": 10,
+            "original_text": "② 정지·후퇴·ㄹ자 보행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "간선도로",
+            "value": 10,
+            "original_text": "③ 간선도로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "주택·상점가·학교",
+            "value": -5,
+            "original_text": "주택·상점가·학교",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "집단보행",
+            "value": -5,
+            "original_text": "집단보행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인",
+            "value": -5,
+            "original_text": "어린이·노인·장애인",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "어린이·노인·장애인보호구역",
+            "value": -15,
+            "original_text": "어린이·노인·장애인보호구역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 현저한 과실",
+            "value": -10,
+            "original_text": "차의 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "차의 중대한 과실",
+            "value": -20,
+            "original_text": "차의 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "보행자",
+            "condition": "보행자 급진입",
+            "value": null,
+            "original_text": "보행자 급진입",
+            "value_status": "비적용"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "보26"
+    ],
+    "extracted_codes": [
+      "보26"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4819,
+    "output_tokens": 1219,
+    "total_tokens": 6038
+  }
+}

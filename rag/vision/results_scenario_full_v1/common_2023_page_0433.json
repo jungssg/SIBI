@@ -1,0 +1,114 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 433,
+  "codes": [
+    "차52-1"
+  ],
+  "chunk_ids": [
+    "0138_차52-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차52-1",
+        "title": "후행 직진 대 문 열림",
+        "participants": [
+          "A: 후행 직진",
+          "B: 문 열림"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "문 열림의 예측가능성 존재",
+            "value": 10,
+            "original_text": "⑤ A 문 열림의 예측가능성 존재",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "⑤ A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "⑤ A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "야간",
+            "value": 10,
+            "original_text": "B 야간",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "주행차로 쪽 문 열림",
+            "value": 10,
+            "original_text": "① B 주행차로 쪽 문 열림",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "급박한 문 열림",
+            "value": 10,
+            "original_text": "② B 급박한 문 열림",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "신호 불이행·지연",
+            "value": 10,
+            "original_text": "③ B 신호 불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "버스·택시 대중교통 승강장에서 문 열림",
+            "value": -20,
+            "original_text": "④ B 버스·택시 대중교통 승강장에서 문 열림",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차52-1"
+    ],
+    "extracted_codes": [
+      "차52-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 858,
+    "total_tokens": 5679
+  }
+}

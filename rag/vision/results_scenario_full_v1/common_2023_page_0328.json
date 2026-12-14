@@ -1,0 +1,93 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 328,
+  "codes": [
+    "차31-1"
+  ],
+  "chunk_ids": [
+    "0106_차31-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차31-1",
+        "title": "직진 대 중앙선 침범 역주행",
+        "participants": [
+          "A: 직진",
+          "B: 중앙선 침범 역주행"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "① A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "② A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "추월금지 장소에서 추월",
+            "value": 10,
+            "original_text": "③ B 추월금지 장소에서 추월",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "① B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "② B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차31-1"
+    ],
+    "extracted_codes": [
+      "차31-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 495,
+    "total_tokens": 5316
+  }
+}

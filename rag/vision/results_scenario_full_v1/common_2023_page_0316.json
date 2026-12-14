@@ -1,0 +1,107 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 316,
+  "codes": [
+    "차19-1"
+  ],
+  "chunk_ids": [
+    "0102_차19-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차19-1",
+        "title": "2개 차량이 나란히 통행 가능한 차로폭에서의 사고",
+        "participants": [
+          "(A) 후행 직진",
+          "(B) 좌(우)회전"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "① A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "① A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "① B 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경신호 불이행·지연",
+            "value": 10,
+            "original_text": "① B 진로변경신호 불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "급 좌·우회전",
+            "value": 10,
+            "original_text": "① B 급 좌·우회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "① B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "① B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차19-1"
+    ],
+    "extracted_codes": [
+      "차19-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 825,
+    "total_tokens": 5646
+  }
+}

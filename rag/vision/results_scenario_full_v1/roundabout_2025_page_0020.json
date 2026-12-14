@@ -1,0 +1,100 @@
+{
+  "corpus": "roundabout_2025",
+  "pdf_page": 20,
+  "codes": [
+    "회전-3"
+  ],
+  "chunk_ids": [
+    "roundabout_202506_0005_회전-3"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "회전-3",
+        "title": "진입 2개 차로에서 양 차량 진입 후 회전 중 사고",
+        "participants": [
+          "레드(A): 진입1차로로 진입, 회전1차로 회전 중 점선구간 진로변경",
+          "블루(B): 회전2차로 회전 중"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 70,
+            "original_value": "70",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 30,
+            "original_value": "30",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "레드(A) 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "레드(A) 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "레드(A) 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "블루(B) 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "블루(B) 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중과실",
+            "value": 20,
+            "original_text": "블루(B) 중과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "회전-3"
+    ],
+    "extracted_codes": [
+      "회전-3"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 668,
+    "total_tokens": 5489
+  }
+}

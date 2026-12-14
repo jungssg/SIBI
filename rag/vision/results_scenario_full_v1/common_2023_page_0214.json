@@ -1,0 +1,151 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 214,
+  "codes": [
+    "차5-1"
+  ],
+  "chunk_ids": [
+    "0070_차5-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차5-1",
+        "title": "직진 대 우회전 사고 [차5]",
+        "participants": [
+          "A: 신호기가 없는 도로에서 우회전",
+          "B: 신호기가 있는 교차도로에서 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "(가) B차량 녹색신호에 직진",
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(가) B차량 녹색신호에 직진",
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          },
+          {
+            "party": "A",
+            "scenario": "(나) B차량 황색신호에 직진",
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(나) B차량 황색신호에 직진",
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "A",
+            "scenario": "(다) B차량 적색신호에 직진",
+            "value": 10,
+            "original_value": "10",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(다) B차량 적색신호에 직진",
+            "value": 90,
+            "original_value": "90",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "대우회전",
+            "value": 10,
+            "original_text": "① A 대우회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "① A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "① A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "① A 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "일시정지위반",
+            "value": 10,
+            "original_text": "② A 일시정지위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "교차로 내 우측으로 진로변경",
+            "value": 10,
+            "original_text": "③ B 교차로 내 우측으로 진로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경시 신호불이행·지연",
+            "value": 10,
+            "original_text": "③ B 진로변경시 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": [
+        ]
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차5-1"
+    ],
+    "extracted_codes": [
+      "차5-1"
+    ],
+    "errors": [],
+    "warnings": [
+    ]
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1473,
+    "total_tokens": 6294
+  }
+}

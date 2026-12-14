@@ -1,0 +1,86 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 478,
+  "codes": [
+    "차55-7"
+  ],
+  "chunk_ids": [
+    "0151_차55-7"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차55-7",
+        "title": "진로변경 대 긴급자동차 직진",
+        "participants": [
+          "(A) 선행 진로변경",
+          "(B) 후행 직진(긴급자동차)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차55-7"
+    ],
+    "extracted_codes": [
+      "차55-7"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 588,
+    "total_tokens": 5409
+  }
+}

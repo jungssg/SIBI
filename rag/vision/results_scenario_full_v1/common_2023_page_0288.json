@@ -1,0 +1,128 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 288,
+  "codes": [
+    "차14-1"
+  ],
+  "chunk_ids": [
+    "0093_차14-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차14-1",
+        "title": "직진 대 우회전 사고 - 상대차량이 맞은편에서 진입",
+        "participants": [
+          "A: 동일 폭 이면도로 사거리에서 우회전",
+          "B: 맞은편 도로에서 우측 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 70,
+            "original_value": "70",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 30,
+            "original_value": "30",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "A 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "대우회전",
+            "value": 10,
+            "original_text": "A 대우회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "A 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "B 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "오른쪽 통행 불이행",
+            "value": 10,
+            "original_text": "B 오른쪽 통행 불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "B 명확한 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차14-1"
+    ],
+    "extracted_codes": [
+      "차14-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 953,
+    "total_tokens": 5774
+  }
+}

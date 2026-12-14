@@ -1,0 +1,135 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 291,
+  "codes": [
+    "차15-1"
+  ],
+  "chunk_ids": [
+    "0094_차15-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차15-1",
+        "title": "직진 대 맞은편 좌회전",
+        "participants": [
+          "A: 신호기에 의해 교통정리가 이루어지고 있지 않은 교차로에서 직진",
+          "B: 맞은편 주행방향에서 좌회전"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 30,
+            "original_value": "30",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 70,
+            "original_value": "70",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "A 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "소좌회전·대좌회전",
+            "value": 10,
+            "original_text": "B 소좌회전·대좌회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "B 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "급좌회전",
+            "value": 10,
+            "original_text": "B 급좌회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "신호불이행,지연",
+            "value": 10,
+            "original_text": "B 신호불이행,지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -10,
+            "original_text": "B 명확한 선진입",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "좌회전 완료 직후",
+            "value": -30,
+            "original_text": "① B 좌회전 완료 직후",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차15-1"
+    ],
+    "extracted_codes": [
+      "차15-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1030,
+    "total_tokens": 5851
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 321,
+  "codes": [
+    "차20-2"
+  ],
+  "chunk_ids": [
+    "0104_차20-2"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차20-2",
+        "title": "후행 우측 좁은 공간 끼어들기 대 선행 좌측 일시정지 대기 후 출발",
+        "participants": [
+          "A: 후행 차량으로, 선행 B차량이 우회전 대기 중인 상태에서 우측 공간으로 끼어들어 우회전 대기",
+          "B: 선행 차량으로, 우회전 대기 중 우회전하면서 A차량과 접촉"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 70,
+            "original_value": "70",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 30,
+            "original_value": "30",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "갓길경계선, 인도 침범시",
+            "value": 10,
+            "original_text": "A 갓길경계선, 인도 침범시",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "우측 공간 넓은 경우",
+            "value": 10,
+            "original_text": "B 우측 공간 넓은 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차20-2"
+    ],
+    "extracted_codes": [
+      "차20-2"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 884,
+    "total_tokens": 5705
+  }
+}

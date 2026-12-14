@@ -1,0 +1,149 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 356,
+  "codes": [
+    "차42-1"
+  ],
+  "chunk_ids": [
+    "0114_차42-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차42-1",
+        "title": "차로 주·정차 중 재추돌(2차) 사고(고속도로등 포함)",
+        "participants": [
+          "A: 뒤차(추돌차)",
+          "B: 앞차(사고로 주정차 중)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "대피불가능 상황",
+            "value": -10,
+            "original_text": "⑤ A 대피불가능 상황",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "고속도로(자동차전용도로 포함)",
+            "value": 20,
+            "original_text": "① B 고속도로(자동차전용도로 포함)",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "주정차에 과실 없음",
+            "value": -20,
+            "original_text": "② B 주정차에 과실 없음",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "추월차로",
+            "value": 10,
+            "original_text": "② B 추월차로",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "야간·악천후등 시야확보 곤란",
+            "value": 10,
+            "original_text": "② B 야간·악천후등 시야확보 곤란",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "전용차로 위반",
+            "value": 10,
+            "original_text": "③ B 전용차로 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "③ B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "③ B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "안전표지판 등 설치",
+            "value": -20,
+            "original_text": "③ B 안전표지판 등 설치",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "비상점멸표시등 점등",
+            "value": -10,
+            "original_text": "④ B 비상점멸표시등 점등",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "대피불가능 상황",
+            "value": -10,
+            "original_text": "④ B 대피불가능 상황",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차42-1"
+    ],
+    "extracted_codes": [
+      "차42-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1350,
+    "total_tokens": 6171
+  }
+}

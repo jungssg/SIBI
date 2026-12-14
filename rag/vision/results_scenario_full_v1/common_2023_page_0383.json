@@ -1,0 +1,142 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 383,
+  "codes": [
+    "차43-5"
+  ],
+  "chunk_ids": [
+    "0121_차43-5"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차43-5",
+        "title": "동일차로 후행차 선 진로변경 대 선행차 후 진로변경",
+        "participants": [
+          "A: 후행차, 선행 진로변경",
+          "B: 선행차, 후진 진로변경"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "과속",
+            "value": 10,
+            "original_text": "A 과속",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "연속진로변경",
+            "value": 10,
+            "original_text": "A 연속진로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "신호 불이행",
+            "value": 10,
+            "original_text": "A 신호 불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "원거리 진로변경",
+            "value": -10,
+            "original_text": "A 원거리 진로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "신호 불이행",
+            "value": 10,
+            "original_text": "B 신호 불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "정차 후 진로변경",
+            "value": 10,
+            "original_text": "B 정차 후 진로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경 금지구간",
+            "value": 10,
+            "original_text": "B 진로변경 금지구간",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경의사 선표시",
+            "value": -20,
+            "original_text": "B 진로변경의사 선표시",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차43-5"
+    ],
+    "extracted_codes": [
+      "차43-5"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 771,
+    "total_tokens": 5592
+  }
+}

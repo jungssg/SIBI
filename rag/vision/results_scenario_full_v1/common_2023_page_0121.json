@@ -1,0 +1,186 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 121,
+  "codes": [
+    "보35",
+    "보36"
+  ],
+  "chunk_ids": [
+    "0044_보35~보36"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "보35",
+        "title": "고속도로에서의 보행자 사고(이유 없는 보행)",
+        "participants": [
+          "A: 이유 없는 보행자",
+          "B: 자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 80,
+            "original_value": "80",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 20,
+            "original_value": "20",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "야간, 악천후 등 시야확보 곤란",
+            "value": 20,
+            "original_text": "A 야간, 악천후 등 시야확보 곤란",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "무단횡단",
+            "value": 20,
+            "original_text": "A 무단횡단",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "보행이 용이한 지역",
+            "value": -20,
+            "original_text": "① A 보행이 용이한 지역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "갓길 보행 중 사고",
+            "value": -20,
+            "original_text": "① A 갓길 보행 중 사고",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "② B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "② B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "안전표지 설치",
+            "value": null,
+            "original_text": "A 안전표지 설치",
+            "value_status": "비적용"
+          }
+        ],
+        "uncertainties": []
+      },
+      {
+        "accident_code": "보36",
+        "title": "고속도로에서의 보행자 사고(이유 있는 보행)",
+        "participants": [
+          "A: 이유 있는 보행자",
+          "B: 자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "야간, 악천후 등 시야확보 곤란",
+            "value": 20,
+            "original_text": "A 야간, 악천후 등 시야확보 곤란",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "무단횡단",
+            "value": 20,
+            "original_text": "A 무단횡단",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "보행이 용이한 지역",
+            "value": -20,
+            "original_text": "① A 보행이 용이한 지역",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "갓길 보행 중 사고",
+            "value": -20,
+            "original_text": "① A 갓길 보행 중 사고",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "안전표지 설치",
+            "value": -20,
+            "original_text": "A 안전표지 설치",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "② B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "② B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "보35",
+      "보36"
+    ],
+    "extracted_codes": [
+      "보35",
+      "보36"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4822,
+    "output_tokens": 1522,
+    "total_tokens": 6344
+  }
+}

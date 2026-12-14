@@ -1,0 +1,100 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 409,
+  "codes": [
+    "차45-6"
+  ],
+  "chunk_ids": [
+    "0130_차45-6"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차45-6",
+        "title": "후행 흰색 실선 앞지르기 대 선행 직진",
+        "participants": [
+          "A차량: 동일 방향·동일 차로로 진행하던 후행 차량. 진로변경이 금지된 흰색 실선 구간에서 진로변경하여 B차량을 추월한 뒤, 앞지르기를 마치고 선행 차량 앞으로 다시 진로변경하다 충돌",
+          "B차량: 동일 방향·동일 차로에서 계속 직진하던 선행 차량"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로양보의무 위반",
+            "value": 10,
+            "original_text": "① B 진로양보의무 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "앞지르기 방해금지 위반",
+            "value": 20,
+            "original_text": "② B 앞지르기 방해금지 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차45-6"
+    ],
+    "extracted_codes": [
+      "차45-6"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 744,
+    "total_tokens": 5565
+  }
+}

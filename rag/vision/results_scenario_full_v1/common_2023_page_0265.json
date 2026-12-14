@@ -1,0 +1,121 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 265,
+  "codes": [
+    "차11-6"
+  ],
+  "chunk_ids": [
+    "0086_차11-6"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차11-6",
+        "title": "우회전차로 직진 대 직진차로 우회전",
+        "participants": [
+          "A: 직진(우회전 노면표시차로)",
+          "B: 우회전(직진 노면표시차로)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "A 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "건널편에 차로가 없는 경우",
+            "value": 10,
+            "original_text": "A 건널편에 차로가 없는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "B의 우회전을 명확히 인식",
+            "value": 10,
+            "original_text": "B의 우회전을 명확히 인식",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경 신호불이행·지연",
+            "value": 10,
+            "original_text": "B 진로변경 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "급우회전",
+            "value": 10,
+            "original_text": "B 급우회전",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차11-6"
+    ],
+    "extracted_codes": [
+      "차11-6"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 967,
+    "total_tokens": 5788
+  }
+}

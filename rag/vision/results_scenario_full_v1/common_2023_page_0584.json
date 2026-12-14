@@ -1,0 +1,307 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 584,
+  "codes": [
+    "거43-1",
+    "거43-2",
+    "거43-3"
+  ],
+  "chunk_ids": [
+    "0187_거43-1~거43-3"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "거43-1",
+        "title": "자전거 전용도로 통행 자전거 대 진로변경 자동차",
+        "participants": [
+          "A: 자전거 전용도로를 통행하는 자전거",
+          "B: 진로변경 자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "(가) 자전거 전용도로",
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(가) 자전거 전용도로",
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "진로변경이 예측 가능한 특별한 사정이 있을 때",
+            "value": 10,
+            "original_text": "A 진로변경이 예측 가능한 특별한 사정이 있을 때",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인명보호 장구 미착용",
+            "value": 10,
+            "original_text": "② A 인명보호 장구 미착용",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "차로와 자전거전용도로/차로 사이에 점선 표시가 있는 경우",
+            "value": 10,
+            "original_text": "① 차로와 자전거전용도로/차로 사이에 점선 표시가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경 신호불이행·지연",
+            "value": 10,
+            "original_text": "B 진로변경 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "급진로변경",
+            "value": 10,
+            "original_text": "B 급진로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      },
+      {
+        "accident_code": "거43-2",
+        "title": "자전거 전용차로 통행 자전거 대 진로변경 자동차",
+        "participants": [
+          "A: 자전거 전용차로를 통행하는 자전거",
+          "B: 진로변경 자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "(나) 자전거 전용차로",
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(나) 자전거 전용차로",
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "진로변경이 예측 가능한 특별한 사정이 있을 때",
+            "value": 10,
+            "original_text": "A 진로변경이 예측 가능한 특별한 사정이 있을 때",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인명보호 장구 미착용",
+            "value": 10,
+            "original_text": "② A 인명보호 장구 미착용",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "차로와 자전거전용도로/차로 사이에 점선 표시가 있는 경우",
+            "value": 10,
+            "original_text": "① 차로와 자전거전용도로/차로 사이에 점선 표시가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경 신호불이행·지연",
+            "value": 10,
+            "original_text": "B 진로변경 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "급진로변경",
+            "value": 10,
+            "original_text": "B 급진로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      },
+      {
+        "accident_code": "거43-3",
+        "title": "자전거 우선도로 통행 자전거 대 진로변경 자동차",
+        "participants": [
+          "A: 자전거 우선도로를 통행하는 자전거",
+          "B: 진로변경 자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "(다) 자전거 우선도로",
+            "value": 10,
+            "original_value": "10",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(다) 자전거 우선도로",
+            "value": 90,
+            "original_value": "90",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "진로변경이 예측 가능한 특별한 사정이 있을 때",
+            "value": 10,
+            "original_text": "A 진로변경이 예측 가능한 특별한 사정이 있을 때",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "인명보호 장구 미착용",
+            "value": 10,
+            "original_text": "② A 인명보호 장구 미착용",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "차로와 자전거전용도로/차로 사이에 점선 표시가 있는 경우",
+            "value": 10,
+            "original_text": "① 차로와 자전거전용도로/차로 사이에 점선 표시가 있는 경우",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경 신호불이행·지연",
+            "value": 10,
+            "original_text": "B 진로변경 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "급진로변경",
+            "value": 10,
+            "original_text": "B 급진로변경",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "거43-1",
+      "거43-2",
+      "거43-3"
+    ],
+    "extracted_codes": [
+      "거43-1",
+      "거43-2",
+      "거43-3"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4831,
+    "output_tokens": 2624,
+    "total_tokens": 7455
+  }
+}

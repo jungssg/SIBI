@@ -1,0 +1,107 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 389,
+  "codes": [
+    "차43-7"
+  ],
+  "chunk_ids": [
+    "0123_차43-7"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차43-7",
+        "title": "안전지대 통과 직진 대 선행 진로변경",
+        "participants": [
+          "A차량: 후행 직진. (가) 안전지대 벗어나기 전, (나) 안전지대 벗어난 후",
+          "B차량: 선행 진로변경"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": "(가) 안전지대 벗어나기 전",
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(가) 안전지대 벗어나기 전",
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          },
+          {
+            "party": "A",
+            "scenario": "(나) 안전지대 벗어난 후",
+            "value": 70,
+            "original_value": "70",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": "(나) 안전지대 벗어난 후",
+            "value": 30,
+            "original_value": "30",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로변경 신호불이행·지연",
+            "value": 10,
+            "original_text": "① 진로변경 신호불이행·지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차43-7"
+    ],
+    "extracted_codes": [
+      "차43-7"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 916,
+    "total_tokens": 5737
+  }
+}

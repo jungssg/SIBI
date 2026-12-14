@@ -1,0 +1,121 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 462,
+  "codes": [
+    "차55-3"
+  ],
+  "chunk_ids": [
+    "0147_차55-3"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차55-3",
+        "title": "좌회전(유턴) 대 같은방향에서 긴급자동차 좌측통행",
+        "participants": [
+          "A: 유턴 또는 좌회전하는 차량",
+          "B: 도로 중앙 또는 왼쪽으로 통행하는 긴급자동차"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "서행불이행",
+            "value": 10,
+            "original_text": "① A 서행불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "방향지시등 미점등, 지연",
+            "value": 10,
+            "original_text": "② A 방향지시등 미점등, 지연",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "신호위반",
+            "value": 20,
+            "original_text": "③ A 신호위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행",
+            "value": -10,
+            "original_text": "① B 서행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -20,
+            "original_text": "④ B 명확한 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차55-3"
+    ],
+    "extracted_codes": [
+      "차55-3"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 1141,
+    "total_tokens": 5962
+  }
+}

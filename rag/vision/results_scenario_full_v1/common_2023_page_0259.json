@@ -1,0 +1,93 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 259,
+  "codes": [
+    "차11-4"
+  ],
+  "chunk_ids": [
+    "0084_차11-4"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차11-4",
+        "title": "직진 노면표시 차로에서 우회전 사고(신호 있음) - 직진차로위반 추월우회전 대 직진우회전차로 직진",
+        "participants": [
+          "A: 추월 우회전(직진 노면표시차로)",
+          "B: 직진(직진·우회전 노면표시차로)"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 100,
+            "original_value": "100",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 0,
+            "original_value": "0",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "① A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "① A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "진로양보의무 위반",
+            "value": 10,
+            "original_text": "① B 진로양보의무 위반",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "① B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "① B 중대한 과실",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차11-4"
+    ],
+    "extracted_codes": [
+      "차11-4"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 646,
+    "total_tokens": 5467
+  }
+}

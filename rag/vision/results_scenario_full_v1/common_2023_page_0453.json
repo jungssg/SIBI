@@ -1,0 +1,107 @@
+{
+  "corpus": "common_2023",
+  "pdf_page": 453,
+  "codes": [
+    "차55-1"
+  ],
+  "chunk_ids": [
+    "0145_차55-1"
+  ],
+  "extraction": {
+    "accidents": [
+      {
+        "accident_code": "차55-1",
+        "title": "녹색직진 대 긴급자동차 적색직진",
+        "participants": [
+          "A차량은 녹색신호에 직진",
+          "B차량(긴급자동차)은 적색신호에 직진"
+        ],
+        "base_fault": [
+          {
+            "party": "A",
+            "scenario": null,
+            "value": 60,
+            "original_value": "60",
+            "reference_code": null
+          },
+          {
+            "party": "B",
+            "scenario": null,
+            "value": 40,
+            "original_value": "40",
+            "reference_code": null
+          }
+        ],
+        "adjustments": [
+          {
+            "party": "A",
+            "condition": "신호불이행",
+            "value": 10,
+            "original_text": "① A 신호불이행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "A 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "A",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "A 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "현저한 과실",
+            "value": 10,
+            "original_text": "B 현저한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "중대한 과실",
+            "value": 20,
+            "original_text": "B 중대한 과실",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "서행",
+            "value": -10,
+            "original_text": "① B 서행",
+            "value_status": "적용값"
+          },
+          {
+            "party": "B",
+            "condition": "명확한 선진입",
+            "value": -20,
+            "original_text": "② B 명확한 선진입",
+            "value_status": "적용값"
+          }
+        ],
+        "uncertainties": []
+      }
+    ],
+    "page_uncertainties": []
+  },
+  "validation": {
+    "status": "PASS",
+    "expected_codes": [
+      "차55-1"
+    ],
+    "extracted_codes": [
+      "차55-1"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "usage": {
+    "input_tokens": 4821,
+    "output_tokens": 690,
+    "total_tokens": 5511
+  }
+}
