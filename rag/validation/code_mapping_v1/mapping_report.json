@@ -1,0 +1,325 @@
+{
+  "rag_chunks_by_corpus": {
+    "common_2023": 189,
+    "roundabout_2025": 17
+  },
+  "rag_unique_accident_codes": 216,
+  "manifest_unique_accident_codes": 216,
+  "vision_json_file_count": 178,
+  "vision_unique_accident_codes": 216,
+  "vision_validation_status_counts": {
+    "PASS": 178
+  },
+  "mapping_status_counts": {
+    "MATCH": 216
+  },
+  "multi_code_chunk_count": 37,
+  "multi_code_chunks": [
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0020_보3~보4",
+      "codes": [
+        "보3",
+        "보4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0021_보5~보6",
+      "codes": [
+        "보5",
+        "보6"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0023_보8~보9",
+      "codes": [
+        "보8",
+        "보9"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0024_보10~보11",
+      "codes": [
+        "보10",
+        "보11"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0028_보15~보16",
+      "codes": [
+        "보15",
+        "보16"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0029_보17~보18",
+      "codes": [
+        "보17",
+        "보18"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0031_보20~보21",
+      "codes": [
+        "보20",
+        "보21"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0034_보24~보25",
+      "codes": [
+        "보24",
+        "보25"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0037_보27-2~보28",
+      "codes": [
+        "보27-2",
+        "보28"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0041_보31~보32",
+      "codes": [
+        "보31",
+        "보32"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0044_보35~보36",
+      "codes": [
+        "보35",
+        "보36"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0095_차16-1~차16-2",
+      "codes": [
+        "차16-1",
+        "차16-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0096_차16-3~차16-4",
+      "codes": [
+        "차16-3",
+        "차16-4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0160_거1-3~거1-4",
+      "codes": [
+        "거1-3",
+        "거1-4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0162_거2-1~거2-2",
+      "codes": [
+        "거2-1",
+        "거2-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0163_거3-1~거3-2",
+      "codes": [
+        "거3-1",
+        "거3-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0164_거3-3~거3-4",
+      "codes": [
+        "거3-3",
+        "거3-4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0165_거4-1~거4-2",
+      "codes": [
+        "거4-1",
+        "거4-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0166_거4-3~거4-4",
+      "codes": [
+        "거4-3",
+        "거4-4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0167_거5-1~거5-2",
+      "codes": [
+        "거5-1",
+        "거5-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0168_거5-3~거5-4",
+      "codes": [
+        "거5-3",
+        "거5-4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0169_거6-1~거6-2",
+      "codes": [
+        "거6-1",
+        "거6-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0170_거6-3~거6-4",
+      "codes": [
+        "거6-3",
+        "거6-4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0171_거7-1~거7-2",
+      "codes": [
+        "거7-1",
+        "거7-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0172_거7-3~거7-4",
+      "codes": [
+        "거7-3",
+        "거7-4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0173_거7-5~거7-6",
+      "codes": [
+        "거7-5",
+        "거7-6"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0174_거8-1~거8-2",
+      "codes": [
+        "거8-1",
+        "거8-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0175_거9-1~거9-2",
+      "codes": [
+        "거9-1",
+        "거9-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0176_거9-3~거9-4",
+      "codes": [
+        "거9-3",
+        "거9-4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0177_거9-5~거9-6",
+      "codes": [
+        "거9-5",
+        "거9-6"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0178_거9-7~거9-8",
+      "codes": [
+        "거9-7",
+        "거9-8"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0179_거10-1~거10-2",
+      "codes": [
+        "거10-1",
+        "거10-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0180_거10-3~거10-4",
+      "codes": [
+        "거10-3",
+        "거10-4"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0182_거31-1~거31-2",
+      "codes": [
+        "거31-1",
+        "거31-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0183_거32-1~거32-2",
+      "codes": [
+        "거32-1",
+        "거32-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0184_거33-1~거33-2",
+      "codes": [
+        "거33-1",
+        "거33-2"
+      ]
+    },
+    {
+      "corpus": "common_2023",
+      "chunk_id": "0187_거43-1~거43-3",
+      "codes": [
+        "거43-1",
+        "거43-2",
+        "거43-3"
+      ]
+    }
+  ],
+  "duplicate_code_within_rag_chunk": [],
+  "page_level_issues": [],
+  "unmatched_codes": [],
+  "notes": [
+    "MATCH는 코드 연결의 일치만 의미하며 PDF 원문 정확도를 보증하지 않음.",
+    "scenario_count는 null 아닌 scenario가 저장된 기본 비율 항목 수임.",
+    "multi_code_chunk_count는 RAG 재구성 시 사고유형별 분리 후보임.",
+    "PDF 시작 페이지는 표 전체의 페이지를 보증하지 않음."
+  ]
+}

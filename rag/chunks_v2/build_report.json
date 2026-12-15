@@ -1,0 +1,18 @@
+{
+  "source_chunks": 206,
+  "accident_rules": 216,
+  "vision_codes": 216,
+  "output_chunks_by_corpus": {
+    "common_2023": 263,
+    "roundabout_2025": 17
+  },
+  "output_roles": {
+    "general": 28,
+    "accident_rule": 216,
+    "shared_context": 36
+  },
+  "source_multi_code_chunks": 37,
+  "warnings": [
+    "공동 해설 경계 없음: common_2023/0034_보24~보25; 코드별 본문만 보존"
+  ]
+}

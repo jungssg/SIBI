@@ -37,8 +37,7 @@ supabase = create_client(
 response = (
     supabase.table("accident_type_index")
     .select(
-        "corpus,chunk_id,codes,title,"
-        "category,search_text"
+        "corpus,chunk_id,codes,title,category,search_text"
     )
     .is_("embedding", "null")
     .order("chunk_id")
