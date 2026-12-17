@@ -30,4 +30,9 @@ rag/vision/images/
 # 한문철TV 대용량 수집 데이터
 raw/hanmoonchul/*.csv
 raw/hanmoonchul/*.json
-raw/hanmoonchul/*.jsonl
+raw/hanmoonchul/*.jsonl``
+
+# Node / React
+node_modules/
+dist/
+.vite/
